@@ -1,0 +1,157 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isHardcodedAdmin() {
+      return isSignedIn()
+        && request.auth.token.email == 'evinda241@gmail.com'
+        && request.auth.token.email_verified == true;
+    }
+
+    function isAdmin() {
+      return isHardcodedAdmin() || exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    function isValidUserProfile(data) {
+      return data.keys().hasOnly([
+          'lastActiveAt',
+          'lastLessonAt',
+          'quotaResetAt',
+          'lessonsCountInWindow',
+          'reviewsCountInWindow',
+          'lessonBatchesInWindow',
+          'reviewBatchesInWindow',
+          'totalLessonBatchesCompleted',
+          'sessionAccuracy',
+          'consecutiveKanjiBatches',
+          'streakCount',
+          'lastStudyDate',
+          'dailyActivity'
+        ])
+        && (!('lastActiveAt' in data) || (data.lastActiveAt is string && data.lastActiveAt.size() <= 64))
+        && (!('lastLessonAt' in data) || (data.lastLessonAt is string && data.lastLessonAt.size() <= 64))
+        && (!('quotaResetAt' in data) || (data.quotaResetAt is string && data.quotaResetAt.size() <= 64))
+        && (!('lessonsCountInWindow' in data) || (data.lessonsCountInWindow is number && data.lessonsCountInWindow >= 0 && data.lessonsCountInWindow <= 100))
+        && (!('reviewsCountInWindow' in data) || (data.reviewsCountInWindow is number && data.reviewsCountInWindow >= 0 && data.reviewsCountInWindow <= 10000))
+        && (!('lessonBatchesInWindow' in data) || (data.lessonBatchesInWindow is number && data.lessonBatchesInWindow >= 0 && data.lessonBatchesInWindow <= 100))
+        && (!('reviewBatchesInWindow' in data) || (data.reviewBatchesInWindow is number && data.reviewBatchesInWindow >= 0 && data.reviewBatchesInWindow <= 1000))
+        && (!('totalLessonBatchesCompleted' in data) || (data.totalLessonBatchesCompleted is number && data.totalLessonBatchesCompleted >= 0 && data.totalLessonBatchesCompleted <= 100000))
+        && (!('sessionAccuracy' in data) || (data.sessionAccuracy is number && data.sessionAccuracy >= 0 && data.sessionAccuracy <= 100))
+        && (!('consecutiveKanjiBatches' in data) || (data.consecutiveKanjiBatches is number && data.consecutiveKanjiBatches >= 0 && data.consecutiveKanjiBatches <= 100))
+        && (!('streakCount' in data) || (data.streakCount is number && data.streakCount >= 0 && data.streakCount <= 100000))
+        && (!('lastStudyDate' in data) || (data.lastStudyDate is string && data.lastStudyDate.size() <= 16))
+        && (!('dailyActivity' in data) || (data.dailyActivity is map && data.dailyActivity.size() <= 35));
+    }
+
+    function isValidProgress(data) {
+      return data.keys().hasAll(['itemId', 'status'])
+        && data.keys().hasOnly([
+          'itemId',
+          'status',
+          'stage',
+          'paceMultiplier',
+          'isLeech',
+          'stage3AtBatch',
+          'correctStreak',
+          'incorrectStreak',
+          'accuracy',
+          'nextReview',
+          'lastReviewedAt',
+          'hasPassedReview',
+          'reviewCount',
+          'mistakeCount',
+          'recentMistakes'
+        ])
+        && data.itemId is string && data.itemId.size() > 0 && data.itemId.size() <= 64
+        && data.status in ['learning', 'learned', 'burned']
+        && (!('stage' in data) || (data.stage is number && data.stage >= 1 && data.stage <= 7))
+        && (!('paceMultiplier' in data) || (data.paceMultiplier is number && data.paceMultiplier >= 0.8 && data.paceMultiplier <= 1.3))
+        && (!('isLeech' in data) || data.isLeech is bool)
+        && (!('stage3AtBatch' in data) || (data.stage3AtBatch is number && data.stage3AtBatch >= 0))
+        && (!('correctStreak' in data) || (data.correctStreak is number && data.correctStreak >= 0))
+        && (!('incorrectStreak' in data) || (data.incorrectStreak is number && data.incorrectStreak >= 0))
+        && (!('accuracy' in data) || (data.accuracy is number && data.accuracy >= 0 && data.accuracy <= 100))
+        && (!('nextReview' in data) || (data.nextReview is string && data.nextReview.size() <= 64))
+        && (!('lastReviewedAt' in data) || (data.lastReviewedAt is string && data.lastReviewedAt.size() <= 64))
+        && (!('hasPassedReview' in data) || data.hasPassedReview is bool)
+        && (!('reviewCount' in data) || (data.reviewCount is number && data.reviewCount >= 0))
+        && (!('mistakeCount' in data) || (data.mistakeCount is number && data.mistakeCount >= 0))
+        && (!('recentMistakes' in data) || (data.recentMistakes is number && data.recentMistakes >= 0));
+    }
+
+    function isValidMaintenanceConfig(data) {
+      return data.keys().hasAll(['mode'])
+        && data.keys().hasOnly([
+          'mode',
+          'title',
+          'message',
+          'scheduledStart',
+          'scheduledEnd',
+          'updatedAt',
+          'updatedBy'
+        ])
+        && data.mode in ['normal', 'scheduled', 'active']
+        && (!('title' in data) || (data.title is string && data.title.size() <= 120))
+        && (!('message' in data) || (data.message is string && data.message.size() <= 500))
+        && (!('scheduledStart' in data) || (data.scheduledStart is string && data.scheduledStart.size() <= 64))
+        && (!('scheduledEnd' in data) || (data.scheduledEnd is string && data.scheduledEnd.size() <= 64))
+        && (!('updatedAt' in data) || (data.updatedAt is string && data.updatedAt.size() <= 64))
+        && (!('updatedBy' in data) || (data.updatedBy is string && data.updatedBy.size() <= 120));
+    }
+
+    function isNotMaintenanceActive() {
+      return !exists(/databases/$(database)/documents/app_config/maintenance)
+        || get(/databases/$(database)/documents/app_config/maintenance).data.mode != 'active';
+    }
+
+    // Default deny all
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Public maintenance configuration (get-only for maintenance doc, admin write-only)
+    match /app_config/{configId} {
+      allow get: if isValidId(configId) && configId == 'maintenance';
+      allow create, update: if isAdmin() && isValidId(configId) && configId == 'maintenance' && isValidMaintenanceConfig(request.resource.data);
+      allow delete: if isAdmin() && isValidId(configId) && configId == 'maintenance';
+    }
+
+    // Admins registry
+    match /admins/{adminId} {
+      allow read: if isSignedIn() && isValidId(adminId) && (request.auth.uid == adminId || isHardcodedAdmin());
+      allow write: if isHardcodedAdmin() && isValidId(adminId);
+    }
+
+    // Public curriculum (Authenticated read-only, Admin write-only)
+    match /kanji/{kanjiId} {
+      allow read: if isSignedIn();
+      allow write: if isAdmin() && isValidId(kanjiId);
+    }
+
+    match /vocab/{vocabId} {
+      allow read: if isSignedIn();
+      allow write: if isAdmin() && isValidId(vocabId);
+    }
+
+    // User profile (activity timestamp, 12-hour quota, anti-avalanche state)
+    match /users/{userId} {
+      allow read: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+      allow create, update: if isSignedIn() && isValidId(userId) && request.auth.uid == userId && (isAdmin() || isNotMaintenanceActive()) && isValidUserProfile(request.resource.data);
+      allow delete: if isSignedIn() && isValidId(userId) && request.auth.uid == userId && (isAdmin() || isNotMaintenanceActive());
+    }
+
+    // User-isolated progress records
+    match /users/{userId}/progress/{progressId} {
+      allow read: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+      allow create, update: if isSignedIn() && isValidId(userId) && isValidId(progressId) && request.auth.uid == userId && (isAdmin() || isNotMaintenanceActive()) && isValidProgress(request.resource.data);
+      allow delete: if isSignedIn() && isValidId(userId) && request.auth.uid == userId && (isAdmin() || isNotMaintenanceActive());
+    }
+  }
+}

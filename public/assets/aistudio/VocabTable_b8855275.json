@@ -1,0 +1,1353 @@
+[
+ {
+  "vocab_id": "v_1",
+  "word": "一日",
+  "meaning": [
+   "Satu hari",
+   "Tanggal satu",
+   "Sepanjang hari"
+  ],
+  "reading": [
+   "いちにち",
+   "ついたち"
+  ],
+  "kanji_dependencies": [
+   "k_1",
+   "k_2"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "一日は二十四時間です。",
+    "indonesian": "Satu hari adalah dua puluh empat jam."
+   },
+   {
+    "japanese": "五月一日から働きます。",
+    "indonesian": "Saya bekerja mulai tanggal satu Mei."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_2",
+  "word": "二日",
+  "meaning": [
+   "Dua hari",
+   "Tanggal dua"
+  ],
+  "reading": [
+   "ふつか"
+  ],
+  "kanji_dependencies": [
+   "k_3",
+   "k_1"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "二日間休みます。",
+    "indonesian": "Saya libur selama dua hari."
+   },
+   {
+    "japanese": "今日は二日です。",
+    "indonesian": "Hari ini tanggal dua."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_3",
+  "word": "三日",
+  "meaning": [
+   "Tiga hari",
+   "Tanggal tiga"
+  ],
+  "reading": [
+   "みっか"
+  ],
+  "kanji_dependencies": [
+   "k_4",
+   "k_1"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "三日間雨が降りました。",
+    "indonesian": "Hujan turun selama tiga hari."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_4",
+  "word": "四日",
+  "meaning": [
+   "Empat hari",
+   "Tanggal empat"
+  ],
+  "reading": [
+   "よっか"
+  ],
+  "kanji_dependencies": [
+   "k_5",
+   "k_1"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "四日にテストがあります。",
+    "indonesian": "Ada ujian pada tanggal empat."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_5",
+  "word": "五日",
+  "meaning": [
+   "Lima hari",
+   "Tanggal lima"
+  ],
+  "reading": [
+   "いつか"
+  ],
+  "kanji_dependencies": [
+   "k_6",
+   "k_1"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "五日後に帰ります。",
+    "indonesian": "Saya akan pulang lima hari lagi."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_6",
+  "word": "六日",
+  "meaning": [
+   "Enam hari",
+   "Tanggal enam"
+  ],
+  "reading": [
+   "むいか"
+  ],
+  "kanji_dependencies": [
+   "k_7",
+   "k_1"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "六日に会いましょう。",
+    "indonesian": "Mari bertemu di tanggal enam."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_7",
+  "word": "七日",
+  "meaning": [
+   "Tujuh hari",
+   "Tanggal tujuh"
+  ],
+  "reading": [
+   "なのか"
+  ],
+  "kanji_dependencies": [
+   "k_8",
+   "k_1"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "七日間の旅行をします。",
+    "indonesian": "Saya akan melakukan perjalanan selama tujuh hari."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_8",
+  "word": "八日",
+  "meaning": [
+   "Delapan hari",
+   "Tanggal delapan"
+  ],
+  "reading": [
+   "ようか"
+  ],
+  "kanji_dependencies": [
+   "k_9",
+   "k_1"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "八日は日曜日です。",
+    "indonesian": "Tanggal delapan adalah hari Minggu."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_9",
+  "word": "九日",
+  "meaning": [
+   "Sembilan hari",
+   "Tanggal sembilan"
+  ],
+  "reading": [
+   "ここのか"
+  ],
+  "kanji_dependencies": [
+   "k_10",
+   "k_1"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "九日は空いていますか。",
+    "indonesian": "Apakah tanggal sembilan kamu luang?"
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_10",
+  "word": "十日",
+  "meaning": [
+   "Sepuluh hari",
+   "Tanggal sepuluh"
+  ],
+  "reading": [
+   "とおか"
+  ],
+  "kanji_dependencies": [
+   "k_11",
+   "k_1"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "十日間、風邪をひきました。",
+    "indonesian": "Saya terkena flu selama sepuluh hari."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_11",
+  "word": "一人",
+  "meaning": [
+   "Satu orang",
+   "Sendirian"
+  ],
+  "reading": [
+   "ひとり"
+  ],
+  "kanji_dependencies": [
+   "k_2",
+   "k_16"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "一人で映画を見ます。",
+    "indonesian": "Saya menonton film sendirian."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_12",
+  "word": "二人",
+  "meaning": [
+   "Dua orang",
+   "Berdua"
+  ],
+  "reading": [
+   "ふたり"
+  ],
+  "kanji_dependencies": [
+   "k_3",
+   "k_16"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "二人でご飯を食べました。",
+    "indonesian": "Makan nasi berdua."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_13",
+  "word": "三百",
+  "meaning": [
+   "Tiga ratus"
+  ],
+  "reading": [
+   "さんびゃく"
+  ],
+  "kanji_dependencies": [
+   "k_4",
+   "k_12"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "三百円です。",
+    "indonesian": "Harganya tiga ratus yen."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_14",
+  "word": "三千",
+  "meaning": [
+   "Tiga ribu"
+  ],
+  "reading": [
+   "さんぜん"
+  ],
+  "kanji_dependencies": [
+   "k_4",
+   "k_13"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "三千円のシャツを買いました。",
+    "indonesian": "Membeli kemeja seharga tiga ribu yen."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_15",
+  "word": "一万円",
+  "meaning": [
+   "Sepuluh ribu yen"
+  ],
+  "reading": [
+   "いちまんえん"
+  ],
+  "kanji_dependencies": [
+   "k_2",
+   "k_14",
+   "k_15"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "一万円札をくずしてください。",
+    "indonesian": "Tolong tukarkan uang pecahan sepuluh ribu yen ini."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_16",
+  "word": "名前",
+  "meaning": [
+   "Nama"
+  ],
+  "reading": [
+   "なまえ"
+  ],
+  "kanji_dependencies": [
+   "k_17",
+   "k_50"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "お名前は何ですか。",
+    "indonesian": "Siapa namamu?"
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_17",
+  "word": "日本",
+  "meaning": [
+   "Jepang"
+  ],
+  "reading": [
+   "にほん",
+   "にっぽん"
+  ],
+  "kanji_dependencies": [
+   "k_1",
+   "k_19"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "日本のアニメが好きです。",
+    "indonesian": "Saya suka anime Jepang."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_18",
+  "word": "月曜日",
+  "meaning": [
+   "Senin",
+   "Hari Senin"
+  ],
+  "reading": [
+   "げつようび"
+  ],
+  "kanji_dependencies": [
+   "k_20",
+   "k_26",
+   "k_1"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "月曜日は忙しいです。",
+    "indonesian": "Hari Senin itu sibuk."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_19",
+  "word": "火曜日",
+  "meaning": [
+   "Selasa",
+   "Hari Selasa"
+  ],
+  "reading": [
+   "かようび"
+  ],
+  "kanji_dependencies": [
+   "k_21",
+   "k_26",
+   "k_1"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "火曜日に休みます。",
+    "indonesian": "Saya libur pada hari Selasa."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_20",
+  "word": "水曜日",
+  "meaning": [
+   "Rabu",
+   "Hari Rabu"
+  ],
+  "reading": [
+   "すいようび"
+  ],
+  "kanji_dependencies": [
+   "k_22",
+   "k_26",
+   "k_1"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "水曜日に映画に行きます。",
+    "indonesian": "Pergi ke bioskop pada hari Rabu."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_21",
+  "word": "木曜日",
+  "meaning": [
+   "Kamis",
+   "Hari Kamis"
+  ],
+  "reading": [
+   "もくようび"
+  ],
+  "kanji_dependencies": [
+   "k_23",
+   "k_26",
+   "k_1"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "木曜日は仕事があります。",
+    "indonesian": "Hari Kamis ada pekerjaan."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_22",
+  "word": "金曜日",
+  "meaning": [
+   "Jumat",
+   "Hari Jumat"
+  ],
+  "reading": [
+   "きんようび"
+  ],
+  "kanji_dependencies": [
+   "k_24",
+   "k_26",
+   "k_1"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "金曜日の夜は楽しいです。",
+    "indonesian": "Malam Jumat itu menyenangkan."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_23",
+  "word": "土曜日",
+  "meaning": [
+   "Sabtu",
+   "Hari Sabtu"
+  ],
+  "reading": [
+   "どようび"
+  ],
+  "kanji_dependencies": [
+   "k_25",
+   "k_26",
+   "k_1"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "土曜日に買い物をします。",
+    "indonesian": "Saya berbelanja di hari Sabtu."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_24",
+  "word": "日曜日",
+  "meaning": [
+   "Minggu",
+   "Hari Minggu"
+  ],
+  "reading": [
+   "にちようび"
+  ],
+  "kanji_dependencies": [
+   "k_1",
+   "k_26"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "日曜日はどこも行きません。",
+    "indonesian": "Hari Minggu saya tidak pergi ke mana-mana."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_25",
+  "word": "上下",
+  "meaning": [
+   "Atas dan bawah",
+   "Naik turun",
+   "Atas bawah"
+  ],
+  "reading": [
+   "じょうげ"
+  ],
+  "kanji_dependencies": [
+   "k_27",
+   "k_28"
+  ],
+  "jlpt_tag": "N3",
+  "context_sentences": [
+   {
+    "japanese": "上下に動かしてください。",
+    "indonesian": "Tolong gerakkan ke atas dan ke bawah."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_26",
+  "word": "大人",
+  "meaning": [
+   "Orang dewasa"
+  ],
+  "reading": [
+   "おとな"
+  ],
+  "kanji_dependencies": [
+   "k_30",
+   "k_16"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "この映画は大人向けです。",
+    "indonesian": "Film ini ditujukan untuk orang dewasa."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_27",
+  "word": "男の子",
+  "meaning": [
+   "Anak laki-laki"
+  ],
+  "reading": [
+   "おとこのこ"
+  ],
+  "kanji_dependencies": [
+   "k_43",
+   "k_45"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "あそこに男の子がいます。",
+    "indonesian": "Di sana ada seorang anak laki-laki."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_28",
+  "word": "女の子",
+  "meaning": [
+   "Anak perempuan"
+  ],
+  "reading": [
+   "おんなのこ"
+  ],
+  "kanji_dependencies": [
+   "k_44",
+   "k_45"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "可愛い女の子ですね。",
+    "indonesian": "Anak perempuan yang manis, ya."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_29",
+  "word": "学生",
+  "meaning": [
+   "Siswa",
+   "Pelajar",
+   "Mahasiswa"
+  ],
+  "reading": [
+   "がくせい"
+  ],
+  "kanji_dependencies": [
+   "k_46",
+   "k_48"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "私は大学の学生です。",
+    "indonesian": "Saya adalah mahasiswa di universitas."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_30",
+  "word": "学校",
+  "meaning": [
+   "Sekolah"
+  ],
+  "reading": [
+   "がっこう"
+  ],
+  "kanji_dependencies": [
+   "k_46",
+   "k_47"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "毎日学校へ行きます。",
+    "indonesian": "Setiap hari pergi ke sekolah."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_31",
+  "word": "今日",
+  "meaning": [
+   "Hari ini",
+   "Zaman sekarang"
+  ],
+  "reading": [
+   "きょう",
+   "こんにち"
+  ],
+  "kanji_dependencies": [
+   "k_75",
+   "k_1"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "今日はとても暑いです。",
+    "indonesian": "Hari ini sangat panas."
+   },
+   {
+    "japanese": "今日のテストは難しいですね。",
+    "indonesian": "Ujian hari ini sulit, ya."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_32",
+  "word": "今年",
+  "meaning": [
+   "Tahun ini",
+   "Tahun sekarang"
+  ],
+  "reading": [
+   "ことし"
+  ],
+  "kanji_dependencies": [
+   "k_75",
+   "k_74"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "今年は日本へ行きたいです。",
+    "indonesian": "Tahun ini saya ingin pergi ke Jepang."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_33",
+  "word": "時間",
+  "meaning": [
+   "Waktu",
+   "Durasi jam"
+  ],
+  "reading": [
+   "じかん"
+  ],
+  "kanji_dependencies": [
+   "k_78",
+   "k_79"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "ゲームをする時間がありません。",
+    "indonesian": "Tidak ada waktu untuk bermain game."
+   },
+   {
+    "japanese": "何時間寝ましたか。",
+    "indonesian": "Berapa jam kamu tidur?"
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_34",
+  "word": "学生",
+  "meaning": [
+   "Siswa",
+   "Mahasiswa"
+  ],
+  "reading": [
+   "がくせい"
+  ],
+  "kanji_dependencies": [
+   "k_70",
+   "k_48"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "私は大学の学生です。",
+    "indonesian": "Saya adalah mahasiswa di universitas."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_35",
+  "word": "学校",
+  "meaning": [
+   "Sekolah",
+   "Tempat belajar"
+  ],
+  "reading": [
+   "がっこう"
+  ],
+  "kanji_dependencies": [
+   "k_70",
+   "k_71"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "毎日学校へ行きます。",
+    "indonesian": "Setiap hari pergi ke sekolah."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_36",
+  "word": "会社",
+  "meaning": [
+   "Perusahaan",
+   "Kantor"
+  ],
+  "reading": [
+   "かいしゃ"
+  ],
+  "kanji_dependencies": [
+   "k_68",
+   "k_69"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "電車で会社に行きます。",
+    "indonesian": "Pergi ke perusahaan naik kereta."
+   },
+   {
+    "japanese": "新しい会社はどうですか。",
+    "indonesian": "Bagaimana dengan perusahaan yang baru?"
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_37",
+  "word": "社会",
+  "meaning": [
+   "Masyarakat",
+   "Dunia sosial"
+  ],
+  "reading": [
+   "しゃかい"
+  ],
+  "kanji_dependencies": [
+   "k_69",
+   "k_68"
+  ],
+  "jlpt_tag": "N4",
+  "context_sentences": [
+   {
+    "japanese": "社会のルールを守りましょう。",
+    "indonesian": "Mari mematuhi aturan masyarakat."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_38",
+  "word": "先生",
+  "meaning": [
+   "Guru",
+   "Pengajar"
+  ],
+  "reading": [
+   "せんせい"
+  ],
+  "kanji_dependencies": [
+   "k_72",
+   "k_48"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "日本語の先生は親切です。",
+    "indonesian": "Guru bahasa Jepang itu ramah."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_39",
+  "word": "先月",
+  "meaning": [
+   "Bulan lalu",
+   "Bulan kemarin"
+  ],
+  "reading": [
+   "せんげつ"
+  ],
+  "kanji_dependencies": [
+   "k_72",
+   "k_20"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "先月、カメラを買いました。",
+    "indonesian": "Bulan lalu, saya membeli kamera."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_40",
+  "word": "来年",
+  "meaning": [
+   "Tahun depan",
+   "Tahun esok"
+  ],
+  "reading": [
+   "らいねん"
+  ],
+  "kanji_dependencies": [
+   "k_61",
+   "k_74"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "来年は二十歳になります。",
+    "indonesian": "Tahun depan saya berusia dua puluh tahun."
+   },
+   {
+    "japanese": "来年もよろしくね。",
+    "indonesian": "Tahun depan juga mohon bantuannya, ya."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_41",
+  "word": "会話",
+  "meaning": [
+   "Percakapan",
+   "Dialog"
+  ],
+  "reading": [
+   "かいわ"
+  ],
+  "kanji_dependencies": [
+   "k_68",
+   "k_52"
+  ],
+  "jlpt_tag": "N4",
+  "context_sentences": [
+   {
+    "japanese": "英語で会話をします。",
+    "indonesian": "Melakukan percakapan dalam bahasa Inggris."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_42",
+  "word": "休み",
+  "meaning": [
+   "Libur",
+   "Istirahat"
+  ],
+  "reading": [
+   "やすみ"
+  ],
+  "kanji_dependencies": [
+   "k_65"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "明日は学校の休みです。",
+    "indonesian": "Besok adalah hari libur sekolah."
+   },
+   {
+    "japanese": "少し休みましょうか。",
+    "indonesian": "Maukah kita istirahat sebentar?"
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_43",
+  "word": "食べる",
+  "meaning": [
+   "Makan",
+   "Menikmati makanan"
+  ],
+  "reading": [
+   "たべる"
+  ],
+  "kanji_dependencies": [
+   "k_62"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "一緒に朝ご飯を食べます。",
+    "indonesian": "Makan sarapan pagi bersama-sama."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_44",
+  "word": "飲む",
+  "meaning": [
+   "Minum",
+   "Menenggak"
+  ],
+  "reading": [
+   "のむ"
+  ],
+  "kanji_dependencies": [
+   "k_63"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "毎日水をたくさん飲みます。",
+    "indonesian": "Setiap hari minum banyak air."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_45",
+  "word": "買う",
+  "meaning": [
+   "Membeli",
+   "Membayar"
+  ],
+  "reading": [
+   "かう"
+  ],
+  "kanji_dependencies": [
+   "k_64"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "新しい服を買いたいです。",
+    "indonesian": "Saya ingin membeli pakaian baru."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_46",
+  "word": "見る",
+  "meaning": [
+   "Melihat",
+   "Menonton"
+  ],
+  "reading": [
+   "みる"
+  ],
+  "kanji_dependencies": [
+   "k_58"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "映画を見るのが好きです。",
+    "indonesian": "Saya suka menonton film."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_47",
+  "word": "行く",
+  "meaning": [
+   "Pergi",
+   "Berangkat"
+  ],
+  "reading": [
+   "いく"
+  ],
+  "kanji_dependencies": [
+   "k_60"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "週末は海へ行きます。",
+    "indonesian": "Akhir pekan saya pergi ke laut."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_48",
+  "word": "天気",
+  "meaning": [
+   "Cuaca",
+   "Keadaan udara"
+  ],
+  "reading": [
+   "てんき"
+  ],
+  "kanji_dependencies": [
+   "k_87",
+   "k_88"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "今日はいい天気ですね。",
+    "indonesian": "Hari ini cuacanya bagus, ya."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_49",
+  "word": "電気",
+  "meaning": [
+   "Listrik",
+   "Lampu"
+  ],
+  "reading": [
+   "でんき"
+  ],
+  "kanji_dependencies": [
+   "k_85",
+   "k_88"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "部屋の電気を消してください。",
+    "indonesian": "Tolong matikan lampu kamar."
+   },
+   {
+    "japanese": "電気が止まりました。",
+    "indonesian": "Listriknya padam."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_50",
+  "word": "電車",
+  "meaning": [
+   "Kereta listrik",
+   "Kereta api"
+  ],
+  "reading": [
+   "でんしゃ"
+  ],
+  "kanji_dependencies": [
+   "k_85",
+   "k_84"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "電車に乗って帰ります。",
+    "indonesian": "Pulang naik kereta."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_51",
+  "word": "半分",
+  "meaning": [
+   "Setengah",
+   "Separuh"
+  ],
+  "reading": [
+   "はんぶん"
+  ],
+  "kanji_dependencies": [
+   "k_77",
+   "k_76"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "ケーキを半分食べました。",
+    "indonesian": "Saya makan separuh kuenya."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_52",
+  "word": "午前",
+  "meaning": [
+   "Pagi hari",
+   "Sebelum siang (AM)"
+  ],
+  "reading": [
+   "ごぜん"
+  ],
+  "kanji_dependencies": [
+   "k_82",
+   "k_80"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "午前九時に起きます。",
+    "indonesian": "Saya bangun jam sembilan pagi."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_53",
+  "word": "午後",
+  "meaning": [
+   "Sore hari",
+   "Sesudah siang (PM)"
+  ],
+  "reading": [
+   "ごご"
+  ],
+  "kanji_dependencies": [
+   "k_82",
+   "k_81"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "午後は勉強します。",
+    "indonesian": "Sore hari saya belajar."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_54",
+  "word": "高い",
+  "meaning": [
+   "Tinggi",
+   "Mahal"
+  ],
+  "reading": [
+   "たかい"
+  ],
+  "kanji_dependencies": [
+   "k_95"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "このカメラはとても高いです。",
+    "indonesian": "Kamera ini sangat mahal."
+   },
+   {
+    "japanese": "高いビルが見えます。",
+    "indonesian": "Bisa melihat gedung yang tinggi."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_55",
+  "word": "安い",
+  "meaning": [
+   "Murah",
+   "Tenang"
+  ],
+  "reading": [
+   "やすい"
+  ],
+  "kanji_dependencies": [
+   "k_96"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "安い服を買いました。",
+    "indonesian": "Membeli baju yang murah."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_56",
+  "word": "新しい",
+  "meaning": [
+   "Baru",
+   "Segar"
+  ],
+  "reading": [
+   "あたらしい"
+  ],
+  "kanji_dependencies": [
+   "k_97"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "新しい車が欲しいです。",
+    "indonesian": "Saya menginginkan mobil baru."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_57",
+  "word": "古い",
+  "meaning": [
+   "Pagi hari",
+   "Sebelum siang"
+  ],
+  "reading": [
+   "ふるい"
+  ],
+  "kanji_dependencies": [
+   "k_98"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "これは古い本です。",
+    "indonesian": "Ini adalah buku tua (kuno)."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_58",
+  "word": "多い",
+  "meaning": [
+   "Sore hari",
+   "Sesudah siang"
+  ],
+  "reading": [
+   "おおい"
+  ],
+  "kanji_dependencies": [
+   "k_93"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "この町は人が多いです。",
+    "indonesian": "Kota ini orangnya banyak."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_59",
+  "word": "少し",
+  "meaning": [
+   "Sedikit",
+   "Sejenak"
+  ],
+  "reading": [
+   "すこし"
+  ],
+  "kanji_dependencies": [
+   "k_94"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "お金が少しあります。",
+    "indonesian": "Ada sedikit uang."
+   },
+   {
+    "japanese": "少し待ちましょう。",
+    "indonesian": "Mari menunggu sejenak."
+   }
+  ]
+ },
+ {
+  "vocab_id": "v_60",
+  "word": "読む",
+  "meaning": [
+   "Membaca",
+   "Mengeja"
+  ],
+  "reading": [
+   "よむ"
+  ],
+  "kanji_dependencies": [
+   "k_56"
+  ],
+  "jlpt_tag": "N5",
+  "context_sentences": [
+   {
+    "japanese": "寝る前に本を読む。",
+    "indonesian": "Membaca buku sebelum tidur."
+   }
+  ]
+ }
+]

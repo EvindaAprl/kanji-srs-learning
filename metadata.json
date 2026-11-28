@@ -1,0 +1,6 @@
+{
+  "name": "Kanji SRS Learning",
+  "description": "A SRS-based Kanji learning application with database persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

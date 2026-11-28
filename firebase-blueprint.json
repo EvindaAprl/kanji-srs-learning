@@ -1,0 +1,118 @@
+{
+  "entities": {
+    "Kanji": {
+      "title": "Kanji",
+      "description": "Kanji character data",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "kanji": { "type": "string" },
+        "meaning": { "type": "array", "items": { "type": "string" } },
+        "kunyomi": { "type": "array", "items": { "type": "string" } },
+        "onyomi": { "type": "array", "items": { "type": "string" } },
+        "radicals_breakdown": { "type": "string" },
+        "unified_mnemonic": { "type": "string" },
+        "jlpt_tag": { "type": "string" }
+      },
+      "required": ["id", "kanji", "meaning", "jlpt_tag"]
+    },
+    "Vocab": {
+      "title": "Vocab",
+      "description": "Vocabulary word data",
+      "type": "object",
+      "properties": {
+        "vocab_id": { "type": "string" },
+        "word": { "type": "string" },
+        "meaning": { "type": "array", "items": { "type": "string" } },
+        "reading": { "type": "array", "items": { "type": "string" } },
+        "kanji_dependencies": { "type": "array", "items": { "type": "string" } },
+        "jlpt_tag": { "type": "string" },
+        "context_sentences": { "type": "array" }
+      },
+      "required": ["vocab_id", "word", "meaning", "reading", "jlpt_tag"]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "User activity tracking, anti-avalanche timestamp, and 12-hour quota metrics",
+      "type": "object",
+      "properties": {
+        "lastActiveAt": { "type": "string", "format": "date-time" },
+        "lastLessonAt": { "type": "string", "format": "date-time" },
+        "quotaResetAt": { "type": "string", "format": "date-time" },
+        "lessonsCountInWindow": { "type": "number" },
+        "reviewsCountInWindow": { "type": "number" },
+        "lessonBatchesInWindow": { "type": "number" },
+        "reviewBatchesInWindow": { "type": "number" },
+        "totalLessonBatchesCompleted": { "type": "number" },
+        "sessionAccuracy": { "type": "number" },
+        "consecutiveKanjiBatches": { "type": "number" },
+        "streakCount": { "type": "number" },
+        "lastStudyDate": { "type": "string", "maxLength": 16 },
+        "dailyActivity": {
+          "type": "object",
+          "description": "Map of local YYYY-MM-DD date keys to total Lessons + Reviews cards completed"
+        }
+      }
+    },
+    "UserProgress": {
+      "title": "UserProgress",
+      "description": "User SRS progress on a specific Kanji or Vocab item",
+      "type": "object",
+      "properties": {
+        "itemId": { "type": "string" },
+        "status": { "type": "string", "enum": ["learning", "learned", "burned"] },
+        "stage": { "type": "number" },
+        "paceMultiplier": { "type": "number" },
+        "isLeech": { "type": "boolean" },
+        "stage3AtBatch": { "type": "number" },
+        "correctStreak": { "type": "number" },
+        "incorrectStreak": { "type": "number" },
+        "accuracy": { "type": "number" },
+        "nextReview": { "type": "string", "format": "date-time" },
+        "lastReviewedAt": { "type": "string", "format": "date-time" },
+        "hasPassedReview": { "type": "boolean" },
+        "reviewCount": { "type": "number" },
+        "mistakeCount": { "type": "number" },
+        "recentMistakes": { "type": "number" }
+      },
+      "required": ["itemId", "status"]
+    },
+    "MaintenanceConfig": {
+      "title": "MaintenanceConfig",
+      "description": "Global application maintenance alert and lockout state",
+      "type": "object",
+      "properties": {
+        "mode": { "type": "string", "enum": ["normal", "scheduled", "active"] },
+        "title": { "type": "string", "maxLength": 120 },
+        "message": { "type": "string", "maxLength": 500 },
+        "scheduledStart": { "type": "string", "format": "date-time", "maxLength": 64 },
+        "scheduledEnd": { "type": "string", "format": "date-time", "maxLength": 64 },
+        "updatedAt": { "type": "string", "format": "date-time", "maxLength": 64 },
+        "updatedBy": { "type": "string", "maxLength": 120 }
+      },
+      "required": ["mode"]
+    }
+  },
+  "firestore": {
+    "/app_config/{configId}": {
+      "schema": "MaintenanceConfig",
+      "description": "Publicly readable application configuration such as maintenance alert & lockout"
+    },
+    "/kanji/{kanjiId}": {
+      "schema": "Kanji",
+      "description": "Kanji curriculum collection"
+    },
+    "/vocab/{vocabId}": {
+      "schema": "Vocab",
+      "description": "Vocab curriculum collection"
+    },
+    "/users/{userId}": {
+      "schema": "UserProfile",
+      "description": "User activity, 12-hour quota, and anti-avalanche state"
+    },
+    "/users/{userId}/progress/{progressId}": {
+      "schema": "UserProgress",
+      "description": "User-specific SRS progress collection"
+    }
+  }
+}

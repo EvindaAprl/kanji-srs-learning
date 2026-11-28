@@ -1,0 +1,12 @@
+{
+  "projectId": "kanji-srs-learning",
+  "appId": "1:435987472805:web:cea2052c863018e059c84c",
+  "apiKey": "AIzaSyAAEC8-MEenT5J9dJNOc9sesEu0tBNyDmw",
+  "authDomain": "kanji-srs-learning.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-kanjisrslearning-f7e11318-398f-427b-9b9a-7886cbbf88dd",
+  "storageBucket": "kanji-srs-learning.firebasestorage.app",
+  "messagingSenderId": "435987472805",
+  "measurementId": "",
+  "oAuthClientId": "435987472805-lruld3mn4tr7lau05kpks5l3j29qp4t6.apps.googleusercontent.com",
+  "recaptchaSiteKey": ""
+}
