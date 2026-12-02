@@ -6,9 +6,9 @@
 
 ## Ringkasan Kurikulum
 
-- **2000 Kanji Terkurasi (JLPT N5–N4):** Dilengkapi arti bahasa Indonesia, bacaan _On'yomi_ & _Kun'yomi_, uraian komponen radikal, serta cerita mnemonik.
+- **300 Kanji Terkurasi:** Dilengkapi arti bahasa Indonesia, bacaan _On'yomi_ & _Kun'yomi_, uraian komponen radikal, serta cerita mnemonik.
 
-- **1200 Kosakata Kontekstual (JLPT N5–N3):** Dilengkapi cara baca, arti, dan contoh kalimat penggunaan dalam bahasa Jepang.
+- **180 Kosakata Kontekstual:** Dilengkapi cara baca, arti, dan contoh kalimat penggunaan dalam bahasa Jepang.
 
 - **Alur Buka Materi Otomatis (_Kanji-to-Vocabulary_):** Kosakata baru hanya akan terbuka secara otomatis setelah seluruh Kanji penyusunnya dipelajari dan lulus tahap pengulangan awal (**Tahap 3 SRS**).
 

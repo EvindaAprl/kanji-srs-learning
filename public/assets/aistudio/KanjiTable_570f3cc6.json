@@ -1498,5 +1498,1505 @@
     "radicals_breakdown": "疒 (Radikal sakit/Ranjang) + 丙 (Api/Tingkat tiga)",
     "unified_mnemonic": "Ada atap pelindung di sisi kiri dan atas yang melambangkan ranjang pasien, dan di dalamnya tubuh terasa panas terbakar demam; artinya sedang Sakit. Bayangkan orang Sakit itu dirawat di kamar BYOU-in (ビョウ / rumah sakit).",
     "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_151",
+    "kanji": "院",
+    "meaning": ["Institusi", "Lembaga", "Gedung"],
+    "kunyomi": [],
+    "onyomi": ["イン"],
+    "radicals_breakdown": "阝 (Bukit/Tembok) + 完 (Selesai/Lengkap)",
+    "unified_mnemonic": "Di balik tembok benteng (kiri) terdapat bangunan yang lengkap fasilitasnya (kanan); itulah sebuah Institusi atau Gedung resmi seperti rumah sakit. Bayangkan di dalam Institusi itu ada mesin kasir yang selalu berbunyi IN-g! (イン).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_152",
+    "kanji": "医",
+    "meaning": ["Dokter", "Medis"],
+    "kunyomi": [],
+    "onyomi": ["イ"],
+    "radicals_breakdown": "匚 (Kotak penyimpanan) + 矢 (Anak panah)",
+    "unified_mnemonic": "Di dalam kotak obat (garis luar) tersimpan anak panah (di dalam) yang digunakan zaman dulu untuk mengeluarkan racun dan mengobati luka; itulah tugas Dokter. Bayangkan Dokter itu selalu memakai jas berwarna I-ndigo (イ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_153",
+    "kanji": "薬",
+    "meaning": ["Obat", "Ramuan"],
+    "kunyomi": ["くすり"],
+    "onyomi": ["ヤク"],
+    "radicals_breakdown": "艹 (Rumput/Tanaman) + 楽 (Senang/Nyaman)",
+    "unified_mnemonic": "Tanaman herbal (di atas) yang diracik hingga membuat tubuhmu kembali merasa senang dan nyaman (di bawah) adalah Obat. Bayangkan Obat herbal itu terbuat dari ekstrak susu sapi YAKU-lt (ヤク).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_154",
+    "kanji": "心",
+    "meaning": ["Hati", "Perasaan", "Pikiran"],
+    "kunyomi": ["こころ"],
+    "onyomi": ["シン"],
+    "radicals_breakdown": "心 (Jantung/Hati)",
+    "unified_mnemonic": "Bentuknya menyerupai bilik jantung manusia yang memompa aliran darah keluar sebagai titik-titik di sekitarnya; inilah Hati dan pusat Perasaan. Bayangkan Hati ini berdetak kencang saat melihat SHIN-obi (シン).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_155",
+    "kanji": "楽",
+    "meaning": ["Menyenangkan", "Nyaman", "Musik"],
+    "kunyomi": ["たの.しい", "たの.しむ", "らく"],
+    "onyomi": ["ガク", "ラク"],
+    "radicals_breakdown": "白 (Putih/Gendang) + 幺 (Tali/Lonceng) + 木 (Kayu)",
+    "unified_mnemonic": "Lihat gendang putih (tengah atas) dan lonceng kecil (kiri kanan) yang digantung pada tiang kayu (bawah); alat musik ini dimainkan untuk menciptakan suasana Menyenangkan. Bayangkan Musik itu sangat RAKU-s (ラク) memanjakan telinga.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_156",
+    "kanji": "歌",
+    "meaning": ["Lagu", "Menyanyi"],
+    "kunyomi": ["うた", "うた.う"],
+    "onyomi": ["カ"],
+    "radicals_breakdown": "哥 (Kakak/Suara berulang) + 欠 (Mulut terbuka lebar)",
+    "unified_mnemonic": "Seseorang di sebelah kanan membuka mulutnya lebar-lebar untuk melantunkan nada yang berulang-ulang di sebelah kiri; dia sedang Menyanyi sebuah Lagu. Bayangkan saat Menyanyi, dia meniru suara burung KA-katua (カ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_157",
+    "kanji": "画",
+    "meaning": ["Gambar", "Lukisan", "Rencana"],
+    "kunyomi": [],
+    "onyomi": ["ガ", "カク"],
+    "radicals_breakdown": "一 (Atas) + 田 (Sawah/Kanvas) + 凵 (Bingkai)",
+    "unified_mnemonic": "Sebuah pemandangan sawah yang indah (tengah) diletakkan rapi di dalam bingkai persegi (bawah); itulah sebuah Lukisan atau Gambar. Bayangkan Lukisan itu dipamerkan di GA-leri (ガ / galeri) seni.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_158",
+    "kanji": "映",
+    "meaning": ["Memantulkan", "Menayangkan"],
+    "kunyomi": ["うつ.る", "うつ.す", "は.える"],
+    "onyomi": ["エイ"],
+    "radicals_breakdown": "日 (Matahari/Cahaya) + 央 (Tengah)",
+    "unified_mnemonic": "Cahaya terang (di kiri) menyorot tepat ke bagian tengah layar (di kanan) untuk Menayangkan gambar bergerak seperti di bioskop. Bayangkan film yang ditayangkan itu mendapatkan nilai EI (エイ / A) sempurna.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_159",
+    "kanji": "写",
+    "meaning": ["Menyalin", "Memotret"],
+    "kunyomi": ["うつ.す", "うつ.る"],
+    "onyomi": ["シャ"],
+    "radicals_breakdown": "冖 (Penutup/Lensa) + 与 (Memberi)",
+    "unified_mnemonic": "Di bawah penutup lensa kamera (garis atas), cahaya masuk dan mencetak gambar persis seperti aslinya; itulah proses Memotret atau Menyalin. Bayangkan saat Memotret, lampu kilatnya bersinar terang seperti SHA-ringan (シャ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_160",
+    "kanji": "真",
+    "meaning": ["Kebenaran", "Asli", "Tengah"],
+    "kunyomi": ["ま", "ま-"],
+    "onyomi": ["シン"],
+    "radicals_breakdown": "十 (Sepuluh) + 目 (Mata) + 一 (Meja) + 八 (Kaki)",
+    "unified_mnemonic": "Sepuluh mata (atas) mengamati dengan cermat di atas meja untuk memastikan keaslian suatu benda; itulah Kebenaran yang Asli. Bayangkan bukti Kebenaran itu disimpan di dalam kotak SHIN-ju (シン / mutiara).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_161",
+    "kanji": "旅",
+    "meaning": ["Perjalanan", "Wisata"],
+    "kunyomi": ["たび"],
+    "onyomi": ["リョ"],
+    "radicals_breakdown": "方 (Bendera rombongan) + 𠂉 (Orang) + 氏 (Klan/Kelompok)",
+    "unified_mnemonic": "Sekelompok orang (kanan) berjalan beriringan mengikuti bendera pemandu (kiri) menuju tempat baru; mereka sedang melakukan Perjalanan Wisata. Bayangkan saat Wisata, pemandunya membawa payung RYO-kan (リョ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_162",
+    "kanji": "館",
+    "meaning": ["Gedung besar", "Balai"],
+    "kunyomi": ["やかた", "たて"],
+    "onyomi": ["カン"],
+    "radicals_breakdown": "飠 (Makanan/Jamuan) + 官 (Pejabat/Pemerintah)",
+    "unified_mnemonic": "Tempat resmi milik pemerintah (kanan) yang menyediakan jamuan makanan dan penginapan (kiri) bagi tamu negara; itulah Gedung besar. Bayangkan di Gedung besar itu tersedia banyak minuman kaleng KAN (カン).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_163",
+    "kanji": "図",
+    "meaning": ["Peta", "Diagram", "Denah"],
+    "kunyomi": ["はか.る"],
+    "onyomi": ["ズ", "ト"],
+    "radicals_breakdown": "囗 (Batas wilayah) + 乂 (Tanda silang) + 冫 (Titik lokasi)",
+    "unified_mnemonic": "Di dalam kotak batas wilayah (囗) terdapat tanda silang dan titik-titik penunjuk arah; ini sangat jelas merupakan gambar Peta atau Denah. Bayangkan kamu melihat Peta harta karun untuk menemukan kebun binatang ZU-u (ズ / zoo).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_164",
+    "kanji": "室",
+    "meaning": ["Ruangan", "Kamar"],
+    "kunyomi": ["むろ"],
+    "onyomi": ["シツ"],
+    "radicals_breakdown": "宀 (Atap) + 至 (Tiba/Sampai)",
+    "unified_mnemonic": "Di bawah atap (atas), tempat di mana langkah kakimu akhirnya tiba dan beristirahat (bawah) adalah sebuah Ruangan atau Kamar. Bayangkan Kamar itu sangat rapi dengan seprai kasur SHITSU (シツ / sheets) putih bersih.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_165",
+    "kanji": "堂",
+    "meaning": ["Aula", "Balai pertemuan"],
+    "kunyomi": [],
+    "onyomi": ["ドウ"],
+    "radicals_breakdown": "尚 (Tinggi/Mulia) + 土 (Tanah)",
+    "unified_mnemonic": "Bangunan tinggi dan megah (atas) yang berdiri kokoh di atas tanah luas (bawah) untuk tempat berkumpul banyak orang; itulah Aula. Bayangkan di tengah Aula itu terdapat patung berlapis emas DOU-jin (ドウ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_166",
+    "kanji": "銀",
+    "meaning": ["Perak"],
+    "kunyomi": ["しろがね"],
+    "onyomi": ["ギン"],
+    "radicals_breakdown": "金 (Logam/Emas) + 艮 (Batas/Keras)",
+    "unified_mnemonic": "Jenis logam mulia (kiri) yang tingkat nilainya berada tepat satu batas di bawah emas (kanan) adalah logam Perak. Bayangkan koin Perak itu berkilau terang saat dilempar ke atas panggung GIN-za (ギン).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_167",
+    "kanji": "地",
+    "meaning": ["Tanah", "Bumi", "Lantai"],
+    "kunyomi": [],
+    "onyomi": ["チ", "ジ"],
+    "radicals_breakdown": "土 (Tanah) + 也 (Juga/Bentuk ular)",
+    "unified_mnemonic": "Hamparan tanah (kiri) yang membentang luas mengikuti kontur lembah dan sungai (kanan) membentuk permukaan Bumi atau Tanah. Bayangkan di atas Tanah itu banyak tumbuh pohon cabe CHI-li (チ / chili).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_168",
+    "kanji": "鉄",
+    "meaning": ["Besi"],
+    "kunyomi": ["くろがね"],
+    "onyomi": ["テツ"],
+    "radicals_breakdown": "金 (Logam) + 失 (Hilang)",
+    "unified_mnemonic": "Logam (kiri) yang sangat keras namun mudah berkarat dan hilang kilaunya (kanan) jika terkena air adalah Besi. Bayangkan batangan Besi itu ditempa menjadi pedang kuat oleh pendekar TETSU-ya (テツ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_169",
+    "kanji": "工",
+    "meaning": ["Konstruksi", "Kerajinan", "Tukang"],
+    "kunyomi": [],
+    "onyomi": ["コウ", "ク"],
+    "radicals_breakdown": "工 (Balok penyangga)",
+    "unified_mnemonic": "Bentuknya persis seperti balok baja profil huruf I yang digunakan untuk menopang bangunan dalam proyek Konstruksi. Bayangkan pekerja Konstruksi itu memakai helm proyek berwarna KOU-ning (コウ / kuning).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_170",
+    "kanji": "場",
+    "meaning": ["Tempat", "Lokasi", "Arena"],
+    "kunyomi": ["ば"],
+    "onyomi": ["ジョウ"],
+    "radicals_breakdown": "土 (Tanah) + 昜 (Matahari terbit/Terang)",
+    "unified_mnemonic": "Sebidang tanah lapang (kiri) yang disinari cahaya matahari terang benderang (kanan) sehingga cocok dijadikan Tempat berkumpul. Bayangkan Tempat itu adalah arena pertunjukan sulap milik JOU-ker (ジョウ / Joker).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_171",
+    "kanji": "町",
+    "meaning": ["Kota kecil", "Kelurahan"],
+    "kunyomi": ["まち"],
+    "onyomi": ["チョウ"],
+    "radicals_breakdown": "田 (Sawah) + 丁 (Jalan/Blok)",
+    "unified_mnemonic": "Area sawah pertanian (kiri) yang mulai ditata dengan blok-blok jalan rapi (kanan) berkembang menjadi sebuah Kota kecil. Bayangkan di Kota kecil itu ada jembatan kayu yang berbunyi CHOU-t! (チョウ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_172",
+    "kanji": "村",
+    "meaning": ["Desa", "Kampung"],
+    "kunyomi": ["むら"],
+    "onyomi": ["ソン"],
+    "radicals_breakdown": "木 (Pohon) + 寸 (Ukuran/Tangan)",
+    "unified_mnemonic": "Sekelompok pohon (kiri) yang dirawat dan diukur batas wilayahnya oleh tangan penduduk (kanan) membentuk sebuah Desa yang asri. Bayangkan kepala Desa itu sedang memetik gitar untuk menyanyikan sebuah SON-g (ソン / lagu).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_173",
+    "kanji": "市",
+    "meaning": ["Kota", "Pasar"],
+    "kunyomi": ["いち"],
+    "onyomi": ["シ"],
+    "radicals_breakdown": "亠 (Atap) + 巾 (Kain/Tenda)",
+    "unified_mnemonic": "Di bawah atap tenda kain yang terbentang lebar (bawah), para pedagang berkumpul menjajakan barang di Pasar yang ramai di pusat Kota. Bayangkan Pasar Kota itu sangat bersih hingga mendapat penghargaan SHI-ty (シ / city).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_174",
+    "kanji": "京",
+    "meaning": ["Ibu kota"],
+    "kunyomi": ["みやこ"],
+    "onyomi": ["キョウ", "ケイ"],
+    "radicals_breakdown": "亠 (Atap) + 口 (Bangunan) + 小 (Kecil/Tiang)",
+    "unified_mnemonic": "Lihatlah gambar istana megah bertingkat tinggi dengan atap runcing (atas) dan pilar kokoh (bawah); bangunan pusat pemerintahan ini melambangkan Ibu kota. Bayangkan di Ibu kota itu banyak terdapat kafe yang menjual kue KYOU-to (キョウ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_175",
+    "kanji": "都",
+    "meaning": ["Metropolis", "Ibu kota"],
+    "kunyomi": ["みやこ"],
+    "onyomi": ["ト", "ツ"],
+    "radicals_breakdown": "者 (Orang) + 阝 (Kota/Bukit)",
+    "unified_mnemonic": "Wilayah berbukit yang dikelilingi benteng (kanan) di mana jutaan orang (kiri) tinggal dan bekerja bersama membentuk kota Metropolis. Bayangkan kota Metropolis itu memiliki menara observasi TO-kyou (ト).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_176",
+    "kanji": "県",
+    "meaning": ["Prefektur", "Provinsi"],
+    "kunyomi": ["か.ける"],
+    "onyomi": ["ケン"],
+    "radicals_breakdown": "目 (Mata) + 𠃊 (Garis batas) + 小 (Kecil)",
+    "unified_mnemonic": "Mata pengawas pemerintah (atas) memantau wilayah administratif di bawah batas garis untuk mengelola satu Provinsi atau Prefektur. Bayangkan gubernur Prefektur itu bernama KEN-ji (ケン).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_177",
+    "kanji": "海",
+    "meaning": ["Laut", "Samudra"],
+    "kunyomi": ["うみ"],
+    "onyomi": ["カイ"],
+    "radicals_breakdown": "氵 (Air) + 毎 (Setiap)",
+    "unified_mnemonic": "Setiap tetes air (di kiri) dari seluruh sungai akhirnya bermuara dan berkumpul menjadi satu di hamparan luas (di kanan); itulah Laut. Bayangkan kamu berlayar melintasi Laut menggunakan kapal KAI-zoku (カイ / bajak laut).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_178",
+    "kanji": "池",
+    "meaning": ["Kolam"],
+    "kunyomi": ["いけ"],
+    "onyomi": ["チ"],
+    "radicals_breakdown": "氵 (Air) + 也 (Bentuk lengkung)",
+    "unified_mnemonic": "Genangan air (kiri) yang tertampung tenang di dalam cekungan tanah yang melengkung (kanan) membentuk sebuah Kolam ikan. Bayangkan di pinggir Kolam itu ada seekor monyet CHI-mpanze (チ) sedang minum.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_179",
+    "kanji": "空",
+    "meaning": ["Langit", "Kosong"],
+    "kunyomi": ["そら", "あ.く", "から"],
+    "onyomi": ["クウ"],
+    "radicals_breakdown": "穴 (Lubang/Gua) + 工 (Konstruksi)",
+    "unified_mnemonic": "Ketika kamu menggali gua atau ruang konstruksi (bawah) hingga tembus ke atas (atas), yang terlihat hanyalah ruang hampa yang Kosong dan hamparan Langit luas. Bayangkan di Langit Kosong itu terbang seekor burung KUU-ku (クウ / cuckoo).",
+    "jlpt_tag": "N5"
+  },
+  {
+    "id": "k_180",
+    "kanji": "風",
+    "meaning": ["Angin", "Gaya"],
+    "kunyomi": ["かぜ", "かざ-"],
+    "onyomi": ["フウ", "フ"],
+    "radicals_breakdown": "几 (Layar/Atap) + 丿 (Tiupan) + 虫 (Serangga)",
+    "unified_mnemonic": "Di bawah layar yang mengembang (garis luar), tiupan udara menerbangkan serangga kecil (di dalam) ke udara; itulah hembusan Angin. Bayangkan Angin itu bertiup sangat kencang hingga mengeluarkan bunyi 'FUU-sh!' (フウ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_181",
+    "kanji": "花",
+    "meaning": ["Bunga"],
+    "kunyomi": ["はな"],
+    "onyomi": ["カ", "ケ"],
+    "radicals_breakdown": "艹 (Rumput/Tanaman) + 化 (Berubah)",
+    "unified_mnemonic": "Bagian dari tanaman hijau (di atas) yang berubah wujud menjadi kelopak warna-warni yang indah (di bawah) adalah Bunga. Bayangkan Bunga cantik itu ditanam di dalam pot KA-ca (カ).",
+    "jlpt_tag": "N5"
+  },
+  {
+    "id": "k_182",
+    "kanji": "草",
+    "meaning": ["Rumput"],
+    "kunyomi": ["くさ"],
+    "onyomi": ["ソウ"],
+    "radicals_breakdown": "艹 (Tanaman) + 早 (Awal/Pagi)",
+    "unified_mnemonic": "Tanaman liar (di atas) yang tumbuh paling awal saat pagi hari terkena embun (di bawah) adalah hamparan Rumput hijau. Bayangkan di atas Rumput itu terbentang karpet untuk bersantai atau SOU-fa (ソウ / sofa).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_183",
+    "kanji": "森",
+    "meaning": ["Hutan lebat"],
+    "kunyomi": ["もり"],
+    "onyomi": ["シン"],
+    "radicals_breakdown": "木 (Pohon) + 木 (Pohon) + 木 (Pohon)",
+    "unified_mnemonic": "Perhatikan ada tiga pohon (木) yang tumbuh berdesakan dan menjulang tinggi; kumpulan banyak pohon seperti ini membentuk Hutan lebat. Bayangkan di dalam Hutan lebat itu terdapat kuil suci SHIN-to (シン).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_184",
+    "kanji": "林",
+    "meaning": ["Hutan kecil", "Rumpun pohon"],
+    "kunyomi": ["はやし"],
+    "onyomi": ["リン"],
+    "radicals_breakdown": "木 (Pohon) + 木 (Pohon)",
+    "unified_mnemonic": "Jika tiga pohon adalah hutan lebat, maka dua pohon (木) yang berdiri berdampingan membentuk Hutan kecil atau Rumpun pohon. Bayangkan di dekat Rumpun pohon itu kamu memetik buah apel RIN-go (リン).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_185",
+    "kanji": "犬",
+    "meaning": ["Anjing"],
+    "kunyomi": ["いぬ"],
+    "onyomi": ["ケン"],
+    "radicals_breakdown": "大 (Besar) + 丶 (Titik/Telinga)",
+    "unified_mnemonic": "Lihat bentuk kanji 'Besar' (大) yang diberi satu titik tambahan di kanan atas; titik itu adalah telinga atau ekor hewan peliharaan setia kita, yaitu Anjing. Bayangkan Anjing pintar itu milik seorang detektif bernama KEN (ケン).",
+    "jlpt_tag": "N5"
+  },
+  {
+    "id": "k_186",
+    "kanji": "鳥",
+    "meaning": ["Burung"],
+    "kunyomi": ["とり"],
+    "onyomi": ["チョウ"],
+    "radicals_breakdown": "白 (Kepala) + 勹 (Sayap) + 灬 (Kaki/Cakar)",
+    "unified_mnemonic": "Piktogram ini sangat jelas: ada paruh dan kepala di atas, sayap yang terlipat di tengah, serta empat cakar kecil di bawah; ini adalah seekor Burung. Bayangkan Burung itu berkicau merdu sambil terbang mengejar CHOU-chou (チョウ / kupu-kupu).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_187",
+    "kanji": "魚",
+    "meaning": ["Ikan"],
+    "kunyomi": ["うお", "さかな"],
+    "onyomi": ["ギョ"],
+    "radicals_breakdown": "⺈ (Kepala) + 田 (Sisik) + 灬 (Ekor)",
+    "unified_mnemonic": "Lihat gambar dari atas ke bawah: ada kepala runcing, tubuh bersisik petak-petak, dan sirip ekor yang mengepak di air; ini adalah Ikan. Bayangkan Ikan segar itu langsung digoreng dengan minyak GYO-za (ギョ).",
+    "jlpt_tag": "N5"
+  },
+  {
+    "id": "k_188",
+    "kanji": "肉",
+    "meaning": ["Daging"],
+    "kunyomi": [],
+    "onyomi": ["ニク"],
+    "radicals_breakdown": "冂 (Potongan) + 人 (Serat) + 人 (Serat)",
+    "unified_mnemonic": "Sebuah potongan besar (garis luar) yang di dalamnya terlihat garis-garis serat otot bertumpuk (dua tanda orang); ini adalah potongan Daging segar. Bayangkan kamu memanggang Daging lezat itu di atas panggangan NIKU-man (ニク).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_189",
+    "kanji": "茶",
+    "meaning": ["Teh"],
+    "kunyomi": [],
+    "onyomi": ["チャ", "サ"],
+    "radicals_breakdown": "艹 (Daun) + 人 (Atap/Orang) + ホ (Pohon)",
+    "unified_mnemonic": "Daun-daun hijau (di atas) yang dipetik oleh orang di bawah naungan pohon (di bawah) untuk diseduh menjadi minuman hangat adalah Teh. Bayangkan kamu meminum Teh harum itu dari cangkir CHA-wan (チャ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_190",
+    "kanji": "牛",
+    "meaning": ["Sapi"],
+    "kunyomi": ["うし"],
+    "onyomi": ["ギュウ"],
+    "radicals_breakdown": "牛 (Kepala dan tanduk sapi)",
+    "unified_mnemonic": "Perhatikan garis miring di kiri atas seperti tanduk yang mencuat keluar dari kepala bertelinga lebar; ini adalah gambar kepala Sapi. Bayangkan Sapi gemuk itu menghasilkan susu segar yang sangat GYUU-t (ギュウ / cute).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_191",
+    "kanji": "明",
+    "meaning": ["Terang", "Cerah", "Jelas"],
+    "kunyomi": ["あ.かり", "あか.るい", "あき.らか"],
+    "onyomi": ["メイ", "ミョウ"],
+    "radicals_breakdown": "日 (Matahari) + 月 (Bulan)",
+    "unified_mnemonic": "Ketika cahaya matahari (kiri) dan cahaya bulan (kanan) bersinar bersamaan, seluruh dunia menjadi sangat Terang dan Jelas. Bayangkan cahaya Terang itu menyinari kalender bulan MEI (メイ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_192",
+    "kanji": "広",
+    "meaning": ["Luas", "Lebar"],
+    "kunyomi": ["ひろ.い", "ひろ.がる"],
+    "onyomi": ["コウ"],
+    "radicals_breakdown": "广 (Atap bangunan) + 厶 (Siku/Ruang terbuka)",
+    "unified_mnemonic": "Bangunan dengan atap besar (atas) yang tidak memiliki sekat dinding di dalamnya menciptakan ruangan yang sangat Luas dan Lebar. Bayangkan ruangan Luas itu digunakan untuk pameran KOU-mputer (コウ / komputer).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_193",
+    "kanji": "悪",
+    "meaning": ["Buruk", "Jahat"],
+    "kunyomi": ["わる.い"],
+    "onyomi": ["アク", "オ"],
+    "radicals_breakdown": "亜 (Urutan kedua/Palsu) + 心 (Hati)",
+    "unified_mnemonic": "Ketika hati seseorang (di bawah) dipenuhi niat palsu dan tipu daya (di atas), maka sifat orang tersebut menjadi Buruk dan Jahat. Bayangkan penjahat berhati Buruk itu memiliki AKU-n (アク / akun) rahasia.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_194",
+    "kanji": "好",
+    "meaning": ["Suka", "Menyukai", "Baik"],
+    "kunyomi": ["この.む", "す.く", "よ.い"],
+    "onyomi": ["コウ"],
+    "radicals_breakdown": "女 (Perempuan/Ibu) + 子 (Anak)",
+    "unified_mnemonic": "Pemandangan seorang ibu (kiri) yang memeluk erat anaknya (kanan) melambangkan kasih sayang murni dan rasa Suka. Bayangkan kamu sangat Suka makan kue KOU-kies (コウ / cookies) buatan ibu.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_195",
+    "kanji": "切",
+    "meaning": ["Memotong", "Penting"],
+    "kunyomi": ["き.る", "き.れる"],
+    "onyomi": ["セツ", "サイ"],
+    "radicals_breakdown": "七 (Tujuh) + 刀 (Pedang)",
+    "unified_mnemonic": "Sebuah pedang tajam (kanan) digunakan untuk menebas benda menjadi tujuh bagian (kiri); inilah aksi Memotong. Bayangkan kamu Memotong kue ulang tahun dalam satu SETSU-kan (セツ / detik).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_196",
+    "kanji": "送",
+    "meaning": ["Mengirim", "Mengantar"],
+    "kunyomi": ["おく.る"],
+    "onyomi": ["ソウ"],
+    "radicals_breakdown": "⻌ (Jalan/Melangkah) + 关 (Menyerahkan/Obor)",
+    "unified_mnemonic": "Seseorang melangkah menyusuri jalan (kiri) sambil membawa obor atau paket dengan kedua tangan (kanan) untuk Mengirim barang tersebut. Bayangkan paket yang kamu Kirim itu berisi SOU-venir (ソウ / suvenir) cantik.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_197",
+    "kanji": "貸",
+    "meaning": ["Meminjamkan", "Menyewakan"],
+    "kunyomi": ["か.す"],
+    "onyomi": ["タイ"],
+    "radicals_breakdown": "代 (Mengganti) + 貝 (Kerang/Uang)",
+    "unified_mnemonic": "Kamu menyerahkan uang (bawah) untuk sementara waktu sebagai pengganti kebutuhan temanmu (atas); kamu sedang Meminjamkan uang. Bayangkan teman yang kamu Pinjami uang itu memakai dasi TAI (タイ / tie) rapi.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_198",
+    "kanji": "借",
+    "meaning": ["Meminjam", "Menyewa"],
+    "kunyomi": ["か.りる"],
+    "onyomi": ["シャク"],
+    "radicals_breakdown": "亻 (Orang) + 昔 (Masa lalu/Lama)",
+    "unified_mnemonic": "Seseorang (kiri) mengambil barang milik temannya yang sudah disimpan sejak masa lalu (kanan) untuk dipakai sementara; dia sedang Meminjam. Bayangkan setelah Meminjam buku, kamu memasukkannya ke dalam SHAKU-shaku (シャク / saku).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_199",
+    "kanji": "開",
+    "meaning": ["Membuka", "Terbuka"],
+    "kunyomi": ["ひら.く", "あ.く", "あ.ける"],
+    "onyomi": ["カイ"],
+    "radicals_breakdown": "門 (Gerbang) + 开 (Dua tangan menarik palang)",
+    "unified_mnemonic": "Dua tangan (di dalam) menarik lepas palang kunci dari sebuah gerbang besar (di luar) sehingga gerbang itu pun Terbuka lebar. Bayangkan saat gerbang Terbuka, muncul seorang pendekar bernama KAI (カイ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_200",
+    "kanji": "閉",
+    "meaning": ["Menutup", "Tertutup"],
+    "kunyomi": ["と.じる", "し.める", "し.まる"],
+    "onyomi": ["ヘイ"],
+    "radicals_breakdown": "門 (Gerbang) + 才 (Palang kunci)",
+    "unified_mnemonic": "Sebuah palang kayu (di dalam) dipasang melintang untuk mengunci rapat daun gerbang besar (di luar) agar pintu Tertutup aman. Bayangkan saat pintu Tertutup rapat, penjaga berteriak 'HEI!' (ヘイ) dari dalam.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_201",
+    "kanji": "門",
+    "meaning": ["Gerbang", "Pintu utama"],
+    "kunyomi": ["かど"],
+    "onyomi": ["モン"],
+    "radicals_breakdown": "門 (Dua daun pintu gerbang)",
+    "unified_mnemonic": "Perhatikan bentuknya yang simetris di kiri dan kanan; ini adalah piktogram langsung dari dua daun pintu Gerbang utama sebuah istana atau kuil. Bayangkan Gerbang raksasa ini dijaga ketat oleh seekor MON-yet (モン / monyet) berseragam.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_202",
+    "kanji": "戸",
+    "meaning": ["Pintu", "Rumah tangga"],
+    "kunyomi": ["と"],
+    "onyomi": ["コ"],
+    "radicals_breakdown": "戸 (Satu daun pintu)",
+    "unified_mnemonic": "Jika kanji sebelumnya adalah gerbang berdaun dua, coba lihat bentuk ini yang hanya memiliki satu sisi daun Pintu lengkap dengan engsel di atasnya. Bayangkan saat kamu mengetuk Pintu itu, terdengar suara 'KO-k, kok!' (コ) dari dalam.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_203",
+    "kanji": "窓",
+    "meaning": ["Jendela"],
+    "kunyomi": ["まど"],
+    "onyomi": ["ソウ"],
+    "radicals_breakdown": "穴 (Lubang) + 厶 (Siku) + 心 (Hati)",
+    "unified_mnemonic": "Di bagian atas ada lubang pada dinding (穴), dan di bawahnya ada hati (心); lubang pada dinding rumah yang membuat hati terasa lega saat melihat pemandangan luar adalah Jendela. Bayangkan di balik Jendela itu sedang berlangsung pertunjukan SOU-nd (ソウ / sound) musik.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_204",
+    "kanji": "屋",
+    "meaning": ["Atap", "Toko", "Bangunan"],
+    "kunyomi": ["や"],
+    "onyomi": ["オク"],
+    "radicals_breakdown": "尸 (Atap/Bentuk tubuh) + 至 (Tiba/Sampai)",
+    "unified_mnemonic": "Di bawah naungan atap pelindung (garis luar), tempat di mana orang-orang tiba dan berkumpul (di dalam) adalah sebuah Bangunan atau Toko. Bayangkan di atas Atap toko itu bertengger seekor burung hantu OKU-lar (オク / okular).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_205",
+    "kanji": "建",
+    "meaning": ["Membangun", "Mendirikan"],
+    "kunyomi": ["た.てる", "た.つ"],
+    "onyomi": ["ケン", "コン"],
+    "radicals_breakdown": "聿 (Kuas/Alat ukur) + 廴 (Langkah panjang/Fondasi)",
+    "unified_mnemonic": "Perhatikan tangan yang memegang alat ukur tegak lurus (kanan) di atas garis fondasi yang membentang panjang (kiri); ini melambangkan proses Membangun gedung dari awal. Bayangkan arsitek yang Membangun gedung itu bernama KEN-ji (ケン).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_206",
+    "kanji": "住",
+    "meaning": ["Tinggal", "Menetap"],
+    "kunyomi": ["す.む", "す.まう"],
+    "onyomi": ["ジュウ"],
+    "radicals_breakdown": "亻 (Orang) + 主 (Tuan/Pemilik)",
+    "unified_mnemonic": "Seorang manusia (kiri) yang menjadi tuan pemilik di dalam rumahnya sendiri (kanan) menandakan bahwa ia Tinggal dan menetap di sana. Bayangkan tempat Tinggal itu sangat sejuk karena dikelilingi pohon JUU-ni (ジュウ / juniper).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_207",
+    "kanji": "所",
+    "meaning": ["Tempat", "Lokasi"],
+    "kunyomi": ["ところ"],
+    "onyomi": ["ショ"],
+    "radicals_breakdown": "戸 (Pintu) + 斤 (Kapak)",
+    "unified_mnemonic": "Di balik pintu kayu (kiri) yang ditebang menggunakan kapak (kanan), terciptalah sebuah ruang kosong yang menjadi Tempat baru. Bayangkan Tempat rahasia itu dijadikan lokasi syuting SHO-w (ショ / show) televisi.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_208",
+    "kanji": "近",
+    "meaning": ["Dekat"],
+    "kunyomi": ["ちか.い"],
+    "onyomi": ["キン"],
+    "radicals_breakdown": "⻌ (Jalan) + 斤 (Kapak)",
+    "unified_mnemonic": "Kamu berjalan menyusuri jalan (kiri) hanya sejauh jarak ayunan sebuah kapak (kanan); jarak itu sangatlah Dekat. Bayangkan saking Dekat-nya, kamu bisa melihat kilauan emas KIN (キン) dari depan rumah.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_209",
+    "kanji": "遠",
+    "meaning": ["Jauh"],
+    "kunyomi": ["とお.い"],
+    "onyomi": ["エン", "オン"],
+    "radicals_breakdown": "⻌ (Jalan) + 袁 (Jubah panjang)",
+    "unified_mnemonic": "Menyusuri jalan (kiri) sambil mengenakan jubah perjalanan panjang yang berdebu (kanan) menandakan perjalanan yang sangat Jauh. Bayangkan perjalanan Jauh itu tidak terasa melelahkan karena kamu punya EN-ergi (エン) penuh.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_210",
+    "kanji": "帰",
+    "meaning": ["Pulang", "Kembali"],
+    "kunyomi": ["かえ.る", "かえ.す"],
+    "onyomi": ["キ"],
+    "radicals_breakdown": "刂 (Pisau/Garis) + 彐 (Tangan) + 巾 (Sapu/Kain)",
+    "unified_mnemonic": "Tangan memegang sapu kain di bagian kanan untuk membersihkan rumah setelah menempuh perjalanan luar; akhirnya kamu Pulang ke rumah. Bayangkan saat Pulang ke rumah, kamu langsung membuka pintu memakai KI-ci (キ / kunci).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_211",
+    "kanji": "通",
+    "meaning": ["Melalui", "Melewati", "Pulang pergi"],
+    "kunyomi": ["とお.る", "かよ.う"],
+    "onyomi": ["ツウ", "ツ"],
+    "radicals_breakdown": "⻌ (Jalan) + 甬 (Lorong/Lonceng)",
+    "unified_mnemonic": "Kamu melangkah menyusuri jalan (kiri) menembus sebuah lorong terowongan panjang (kanan); ini melambangkan aksi Melalui atau rute pulang-pergi rutin. Bayangkan saat Melalui terowongan itu, kereta membunyikan klakson 'TSUU-t!' (ツウ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_212",
+    "kanji": "運",
+    "meaning": ["Mengangkut", "Keberuntungan", "Bergerak"],
+    "kunyomi": ["はこ.ぶ"],
+    "onyomi": ["ウン"],
+    "radicals_breakdown": "⻌ (Jalan) + 軍 (Pasukan/Kereta perang)",
+    "unified_mnemonic": "Pasukan kereta logistik (kanan) bergerak menyusuri jalan raya (kiri) untuk Mengangkut perbekalan ke garis depan. Bayangkan truk yang Mengangkut barang itu berbunyi 'UN-g, ung!' (ウン) karena muatannya berat.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_213",
+    "kanji": "転",
+    "meaning": ["Berguling", "Berputar", "Berpindah"],
+    "kunyomi": ["ころ.がる", "ころ.ぶ"],
+    "onyomi": ["テン"],
+    "radicals_breakdown": "車 (Roda/Mobil) + 云 (Awan/Berputar)",
+    "unified_mnemonic": "Roda kendaraan (kiri) yang berputar cepat hingga mengepulkan debu seperti awan (kanan) melambangkan gerakan Berputar atau Berguling. Bayangkan ban mobil itu Berputar sampai terlempar mengenai TEN-da (テン) kemah.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_214",
+    "kanji": "乗",
+    "meaning": ["Naik", "Menunggangi"],
+    "kunyomi": ["の.る", "の.せる"],
+    "onyomi": ["ジョウ"],
+    "radicals_breakdown": "禾 (Gandum/Pohon) + 北 (Utara/Duduk)",
+    "unified_mnemonic": "Lihatlah bentuk orang yang duduk bertengger di atas cabang pohon atau kendaraan; ini melambangkan posisi Naik ke atas kendaraan. Bayangkan kamu Naik ke atas kereta peluru bersama pahlawan JOU-e (ジョウ / Joe).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_215",
+    "kanji": "降",
+    "meaning": ["Turun", "Jatuh dari langit"],
+    "kunyomi": ["お.りる", "ふ.る"],
+    "onyomi": ["コウ"],
+    "radicals_breakdown": "阝 (Bukit) + 夂 (Kaki melangkah) + ヰ (Tangga)",
+    "unified_mnemonic": "Di sisi kiri ada bukit curam, dan di sisi kanan ada langkah kaki menuruni anak tangga; ini adalah gerakan Turun dari ketinggian atau hujan yang Turun. Bayangkan saat Turun dari bukit, kamu mengenakan jaket KOU-to (コウ / coat).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_216",
+    "kanji": "着",
+    "meaning": ["Tiba", "Memakai pakaian"],
+    "kunyomi": ["き.る", "つ.く"],
+    "onyomi": ["チャク"],
+    "radicals_breakdown": "羊 (Domba/Wol) + 目 (Mata)",
+    "unified_mnemonic": "Bulu domba hangat (atas) yang dikenakan menutupi tubuh hingga setinggi mata (bawah) melambangkan Memakai pakaian, sekaligus menandakan kamu telah Tiba di tujuan. Bayangkan saat Tiba di pesta, kamu memakai jaket CHAKU-et (チャク / jacket) baru.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_217",
+    "kanji": "発",
+    "meaning": ["Berangkat", "Memancarkan", "Terbit"],
+    "kunyomi": [],
+    "onyomi": ["ハツ", "ホツ"],
+    "radicals_breakdown": "癶 (Dua kaki melangkah) + 弓 (Busur) + 殳 (Tombak)",
+    "unified_mnemonic": "Dua kaki di bagian atas melompat maju bersamaan dengan melesatnya anak panah dari busur di bawah; ini melambangkan momen Berangkat atau meluncur cepat. Bayangkan sebelum Berangkat ke luar negeri, kamu memakai topi HATSU (ハツ / hats).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_218",
+    "kanji": "急",
+    "meaning": ["Tergesa-gesa", "Darurat", "Cepat"],
+    "kunyomi": ["いそ.ぐ"],
+    "onyomi": ["キュウ"],
+    "radicals_breakdown": "⺈ (Orang) + 彐 (Tangan meraih) + 心 (Hati)",
+    "unified_mnemonic": "Ketika hati di bagian bawah berdetak kencang dan tangan di atas meraih barang dengan panik, kamu sedang dalam kondisi Tergesa-gesa atau Darurat. Bayangkan saking Tergesa-gesa-nya, kamu berlari sambil memegang tongkat KYUU (キュウ / cue) biliar.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_219",
+    "kanji": "速",
+    "meaning": ["Cepat", "Kecepatan"],
+    "kunyomi": ["はや.い", "すみ.やか"],
+    "onyomi": ["ソク"],
+    "radicals_breakdown": "⻌ (Jalan) + 束 (Ikat/Bundel)",
+    "unified_mnemonic": "Kamu mengikat semua barang bawaanmu menjadi satu bundel ringkas (kanan) agar bisa melesat di jalan (kiri) dengan sangat Cepat. Bayangkan larimu sangat Cepat karena memakai sepatu SOKU-s (ソク / socks) roket.",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_220",
+    "kanji": "遅",
+    "meaning": ["Terlambat", "Lambat"],
+    "kunyomi": ["おく.れる", "おそ.い"],
+    "onyomi": ["チ"],
+    "radicals_breakdown": "⻌ (Jalan) + 尸 (Atap/Tubuh) + 羊 (Domba)",
+    "unified_mnemonic": "Di jalan raya (kiri), langkahmu tertahan di belakang kawanan domba yang berjalan santai (kanan), membuatmu menjadi Terlambat. Bayangkan karena Terlambat masuk kelas, kamu hanya bisa makan keripik CHI-ps (チ / chips) di luar.",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_221",
+    "kanji": "朝",
+    "meaning": ["Pagi"],
+    "kunyomi": ["あさ"],
+    "onyomi": ["チョウ"],
+    "radicals_breakdown": "十 (Sepuluh) + 日 (Matahari) + 十 (Sepuluh) + 月 (Bulan)",
+    "unified_mnemonic": "Lihatlah di sebelah kiri ada matahari yang naik di antara rerumputan, sementara di sebelah kanan bulan pucat mulai menghilang; momen pergantian ini adalah waktu Pagi. Bayangkan di Pagi hari yang cerah, kamu melihat kupu-kupu CHOU-chou (チョウ) terbang.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_222",
+    "kanji": "昼",
+    "meaning": ["Siang hari"],
+    "kunyomi": ["ひる"],
+    "onyomi": ["チュウ"],
+    "radicals_breakdown": "尺 (Ukuran/Atap) + 日 (Matahari) + 一 (Garis batas)",
+    "unified_mnemonic": "Matahari (tengah) berada tepat di titik puncak tertinggi di bawah langit dan di atas garis cakrawala; itulah waktu Siang hari yang terik. Bayangkan pada Siang hari kamu makan siang di restoran CHUU-ka (チュウ / masakan Tionghoa).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_223",
+    "kanji": "夕",
+    "meaning": ["Petang", "Sore"],
+    "kunyomi": ["ゆう"],
+    "onyomi": ["セキ"],
+    "radicals_breakdown": "夕 (Bulan sabit awal)",
+    "unified_mnemonic": "Bentuknya menyerupai bulan sabit yang baru saja mulai tampak samar di langit saat matahari tenggelam; inilah waktu Petang atau Sore. Bayangkan di waktu Petang yang tenang, kamu duduk bersantai bersama sahabatmu SEKI (セキ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_224",
+    "kanji": "夜",
+    "meaning": ["Malam"],
+    "kunyomi": ["よ", "よる"],
+    "onyomi": ["ヤ"],
+    "radicals_breakdown": "亠 (Atap langit) + 亻 (Orang) + 夕 (Petang)",
+    "unified_mnemonic": "Di bawah atap langit gelap (atas), orang-orang (kiri) beristirahat setelah waktu petang berlalu (kanan); suasana gelap ini adalah Malam. Bayangkan di tengah Malam yang sunyi terdengar suara teriakan 'YA-hoo!' (ヤ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_225",
+    "kanji": "晩",
+    "meaning": ["Malam hari", "Petang"],
+    "kunyomi": [],
+    "onyomi": ["バン"],
+    "radicals_breakdown": "日 (Matahari) + 免 (Menghilang/Kelinci)",
+    "unified_mnemonic": "Ketika matahari (kiri) telah sepenuhnya menghilang dari pandangan (kanan), tibalah waktu Malam hari. Bayangkan pada Malam hari itu kamu menonton konser grup BAN-d (バン / band) favoritmu.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_226",
+    "kanji": "春",
+    "meaning": ["Musim semi"],
+    "kunyomi": ["はる"],
+    "onyomi": ["シュン"],
+    "radicals_breakdown": "三 (Tiga) + 人 (Orang) + 日 (Matahari)",
+    "unified_mnemonic": "Tiga garis tunas tanaman menembus tanah ketika orang-orang (tengah) keluar menikmati hangatnya matahari (bawah); inilah keindahan Musim semi. Bayangkan di Musim semi itu kamu menghirup udara segar yang membuat hidungmu bersin 'SHUN!' (シュン).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_227",
+    "kanji": "夏",
+    "meaning": ["Musim panas"],
+    "kunyomi": ["なつ"],
+    "onyomi": ["カ", "ゲ"],
+    "radicals_breakdown": "一 (Atas) + 自 (Kepala) + 夂 (Kaki melangkah)",
+    "unified_mnemonic": "Lihatlah sosok dengan kepala besar di bawah terik matahari dan kaki yang melangkah santai berlibur di pantai; inilah suasana Musim panas. Bayangkan di Musim panas yang terik, kamu memakai kipas angin raksasa milik KA-mi (カ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_228",
+    "kanji": "秋",
+    "meaning": ["Musim gugur"],
+    "kunyomi": ["あき"],
+    "onyomi": ["シュウ"],
+    "radicals_breakdown": "禾 (Padi/Gandum) + 火 (Api)",
+    "unified_mnemonic": "Tanaman padi (kiri) menguning keemasan dan daun-daun berubah warna semerah api (kanan); pemandangan ini menandai datangnya Musim gugur. Bayangkan di Musim gugur kamu berjalan-jalan sambil mengenakan SHUU-zu (シュウ / sepatu) bot.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_229",
+    "kanji": "冬",
+    "meaning": ["Musim dingin"],
+    "kunyomi": ["ふゆ"],
+    "onyomi": ["トウ"],
+    "radicals_breakdown": "夂 (Kaki melangkah/Akhir) + 冫 (Dua titik es)",
+    "unified_mnemonic": "Di akhir perjalanan tahun (atas), dua tetes air membeku menjadi kristal es (bawah); inilah pertanda tibanya Musim dingin. Bayangkan di Musim dingin itu kamu menghangatkan diri dengan makan roti TOU-sto (トウ / toast).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_230",
+    "kanji": "暑",
+    "meaning": ["Panas (cuaca)"],
+    "kunyomi": ["あつ.い"],
+    "onyomi": ["ショ"],
+    "radicals_breakdown": "日 (Matahari) + 者 (Orang)",
+    "unified_mnemonic": "Matahari (atas) bersinar sangat terik tepat di atas kepala seseorang (bawah), membuat cuaca terasa sangat Panas. Bayangkan karena cuaca terlalu Panas, kamu berteduh sambil menonton SHO-w (ショ / show) komedi.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_231",
+    "kanji": "寒",
+    "meaning": ["Dingin (cuaca)"],
+    "kunyomi": ["さむ.い"],
+    "onyomi": ["カン"],
+    "radicals_breakdown": "宀 (Atap) + 井 (Sumur/Tumpukan) + 冫 (Es)",
+    "unified_mnemonic": "Di dalam rumah beratap (atas), seseorang meringkuk di balik selimut berlapis-lapis karena di luar terdapat bongkahan es (dua titik di bawah); cuaca sedang sangat Dingin. Bayangkan saking Dingin-nya, kamu memeluk kaleng kopi hangat KAN (カン).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_232",
+    "kanji": "暖",
+    "meaning": ["Hangat"],
+    "kunyomi": ["あたた.かい", "あたた.まる"],
+    "onyomi": ["ダン"],
+    "radicals_breakdown": "日 (Matahari) + 爰 (Tangan mengulur)",
+    "unified_mnemonic": "Sinar matahari (kiri) memancarkan kehangatan lembut seperti uluran tangan sahabat (kanan), membuat tubuh terasa sangat Hangat. Bayangkan ruangan Hangat itu dilengkapi alat pemanas DAN-bou (ダン).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_233",
+    "kanji": "涼",
+    "meaning": ["Sejuk", "Adem"],
+    "kunyomi": ["すず.しい", "すず.む"],
+    "onyomi": ["リョウ"],
+    "radicals_breakdown": "氵 (Air) + 京 (Ibu kota/Istana)",
+    "unified_mnemonic": "Percikan air jernih (kiri) yang mengalir di taman istana ibu kota (kanan) menciptakan hembusan angin yang sangat Sejuk. Bayangkan udara Sejuk itu dinikmati oleh seorang wisatawan bernama RYOU (リョウ).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_234",
+    "kanji": "冷",
+    "meaning": ["Dingin (benda)", "Mendinginkan"],
+    "kunyomi": ["つめ.たい", "ひ.える", "さ.める"],
+    "onyomi": ["レイ"],
+    "radicals_breakdown": "冫 (Es) + 令 (Perintah)",
+    "unified_mnemonic": "Kristal es (kiri) yang membekukan cairan sesuai perintah (kanan) membuat air atau benda terasa Dingin saat disentuh. Bayangkan minuman Dingin itu disajikan di atas nampan REI-zouko (レイ / kulkas).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_235",
+    "kanji": "温",
+    "meaning": ["Hangat (suhu)", "Suhu"],
+    "kunyomi": ["あたた.かい", "あたた.める"],
+    "onyomi": ["オン"],
+    "radicals_breakdown": "氵 (Air) + 日 (Matahari) + 皿 (Mangkuk/Bak)",
+    "unified_mnemonic": "Air (kiri) yang dipanaskan oleh sinar matahari (kanan atas) di dalam sebuah bak pemandian (kanan bawah) menghasilkan pemandian air panas yang Hangat. Bayangkan pemandian Hangat itu menyalakan mode ON (オン) pada tubuhmu.",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_236",
+    "kanji": "飯",
+    "meaning": ["Nasi", "Makanan"],
+    "kunyomi": ["めし"],
+    "onyomi": ["ハン"],
+    "radicals_breakdown": "飠 (Makanan) + 反 (Melawan/Berbalik)",
+    "unified_mnemonic": "Makanan pokok (kiri) yang dimasak di dalam panci hingga matang sempurna dan mengenyangkan perut yang lapar (kanan) adalah Nasi. Bayangkan sepiring Nasi hangat itu dimakan bersama dengan HAN-baga (ハン / hamburger).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_237",
+    "kanji": "料",
+    "meaning": ["Bahan", "Biaya", "Tarif"],
+    "kunyomi": [],
+    "onyomi": ["リョウ"],
+    "radicals_breakdown": "米 (Beras) + 斗 (Takaran gayung)",
+    "unified_mnemonic": "Butiran beras (kiri) yang ditakar menggunakan gayung pengukur (kanan) untuk menentukan jumlah Bahan masakan sekaligus menghitung Biaya harganya. Bayangkan takaran Bahan itu diawasi oleh koki ahli RYOU-ri (リョウ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_238",
+    "kanji": "理",
+    "meaning": ["Logika", "Alasan", "Mengatur"],
+    "kunyomi": ["ことわり"],
+    "onyomi": ["リ"],
+    "radicals_breakdown": "王 (Permata/Raja) + 里 (Desa/Kampung)",
+    "unified_mnemonic": "Seorang pengrajin permata (kiri) memotong dan memoles batu berharga mengikuti garis serat alaminya (kanan) dengan penuh Logika dan keteraturan. Bayangkan semua aturan Logika itu ditulis rapi oleh ahli hukum RI-ku (リ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_239",
+    "kanji": "味",
+    "meaning": ["Rasa", "Cita rasa"],
+    "kunyomi": ["あじ", "あじ.わう"],
+    "onyomi": ["ミ"],
+    "radicals_breakdown": "口 (Mulut) + 未 (Belum matang)",
+    "unified_mnemonic": "Mulut (kiri) mencicipi buah yang belum sepenuhnya matang (kanan) untuk mengecek bagaimana Rasa asam atau manisnya. Bayangkan saat mencicipi Rasa sup itu, kamu langsung berteriak 'MI-so!' (ミ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_240",
+    "kanji": "塩",
+    "meaning": ["Garam"],
+    "kunyomi": ["しお"],
+    "onyomi": ["エン"],
+    "radicals_breakdown": "土 (Tanah) + 卜 (Ramalan) + 口 (Mulut) + 皿 (Piring)",
+    "unified_mnemonic": "Mineral putih dari tanah pesisir (kiri) yang ditaburkan di atas piring makanan (kanan bawah) untuk memberi rasa asin pada mulut adalah Garam. Bayangkan Garam itu diproduksi oleh mesin pemurni EN-zin (エン / engine).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_241",
+    "kanji": "甘",
+    "meaning": ["Manis"],
+    "kunyomi": ["あま.い", "あま.える"],
+    "onyomi": ["カン"],
+    "radicals_breakdown": "甘 (Mulut menyimpan sesuatu yang enak)",
+    "unified_mnemonic": "Lihatlah bentuk kotak mulut (口) yang menahan satu butir permen di tengahnya agar tidak cepat habis; rasanya pasti sangat Manis. Bayangkan permen Manis itu disimpan di dalam toples kaleng KAN (カン).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_242",
+    "kanji": "辛",
+    "meaning": ["Pedas", "Sulit", "Pahit kehidupan"],
+    "kunyomi": ["から.い", "つら.い"],
+    "onyomi": ["シン"],
+    "radicals_breakdown": "立 (Berdiri) + 十 (Jarum/Tusuk)",
+    "unified_mnemonic": "Bentuknya menyerupai jarum tajam yang menusuk lidah saat kamu menggigit cabai rawit; sensasi menyengat itu adalah rasa Pedas. Bayangkan saking Pedas-nya makanan itu, wajahmu memerah seperti SHIN-chan (シン).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_243",
+    "kanji": "苦",
+    "meaning": ["Pahit", "Menderita"],
+    "kunyomi": ["にが.い", "くる.しい"],
+    "onyomi": ["ク"],
+    "radicals_breakdown": "艹 (Rumput/Tanaman) + 古 (Tua/Kuno)",
+    "unified_mnemonic": "Tanaman herbal (atas) yang sudah terlalu tua dan kering (bawah) akan menghasilkan ekstrak rasa yang sangat Pahit saat diminum. Bayangkan saat meminum jamu Pahit itu, kamu mengerang 'KU-h, pahit!' (ク).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_244",
+    "kanji": "痛",
+    "meaning": ["Sakit", "Nyeri"],
+    "kunyomi": ["いた.い", "いた.む"],
+    "onyomi": ["ツウ"],
+    "radicals_breakdown": "疒 (Ranjang sakit) + 甬 (Menembus/Lorong)",
+    "unified_mnemonic": "Di atas ranjang pasien (garis luar), terasa sensasi berdenyut tajam yang menembus tubuh (di dalam); itulah rasa Sakit atau Nyeri. Bayangkan saat kakimu terasa Nyeri, kamu meringis 'TSUU-h!' (ツウ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_245",
+    "kanji": "疲",
+    "meaning": ["Lelah", "Capek"],
+    "kunyomi": ["つか.れる"],
+    "onyomi": ["ヒ"],
+    "radicals_breakdown": "疒 (Ranjang sakit) + 皮 (Kulit)",
+    "unified_mnemonic": "Ketika seluruh otot di balik kulitmu (di dalam) terasa lemah hingga kamu harus berbaring di atas ranjang (garis luar), tubuhmu sedang sangat Lelah. Bayangkan saking Lelah-nya, kamu langsung tertidur di atas sofa HI-jau (ヒ).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_246",
+    "kanji": "眠",
+    "meaning": ["Mengantuk", "Tidur"],
+    "kunyomi": ["ねむ.い", "ねむ.る"],
+    "onyomi": ["ミン"],
+    "radicals_breakdown": "目 (Mata) + 民 (Rakyat/Orang)",
+    "unified_mnemonic": "Ketika mata seseorang (kiri) mulai terasa berat dan perlahan terpejam (kanan), ia sedang Mengantuk dan bersiap untuk Tidur. Bayangkan agar cepat Tidur, kamu meminum teh daun MIN-t (ミン / mint) hangat.",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_247",
+    "kanji": "忙",
+    "meaning": ["Sibuk"],
+    "kunyomi": ["いそが.しい"],
+    "onyomi": ["ボウ"],
+    "radicals_breakdown": "忄 (Hati) + 亡 (Hilang/Meninggal)",
+    "unified_mnemonic": "Ketika pikiran dan hati di sebelah kiri seolah hilang kendali (kanan) karena banyaknya tumpukan pekerjaan, kamu sedang sangat Sibuk. Bayangkan saking Sibuk-nya di kantor, kamu sampai lupa bermain BOU-ling (ボウ / bowling).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_248",
+    "kanji": "暇",
+    "meaning": ["Waktu luang", "Senggang"],
+    "kunyomi": ["ひま"],
+    "onyomi": ["カ"],
+    "radicals_breakdown": "日 (Matahari/Hari) + 叚 (Palsu/Santai)",
+    "unified_mnemonic": "Hari yang berjalan santai (kiri) tanpa beban pekerjaan mendesak (kanan) memberimu Waktu luang yang sangat berharga. Bayangkan di Waktu luang itu kamu bersantai di dalam KA-fe (カ / kafe) favorit.",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_249",
+    "kanji": "遊",
+    "meaning": ["Bermain", "Bersenang-senang"],
+    "kunyomi": ["あそ.ぶ"],
+    "onyomi": ["ユウ"],
+    "radicals_breakdown": "⻌ (Jalan) + 方 (Bendera) + 子 (Anak)",
+    "unified_mnemonic": "Anak-anak (kanan bawah) berlarian bebas di jalanan (kiri) sambil mengibarkan bendera mainan (tengah); mereka sedang asyik Bermain. Bayangkan saat Bermain di taman, kamu berteriak riang 'YUU-hu!' (ユウ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_250",
+    "kanji": "泳",
+    "meaning": ["Berenang"],
+    "kunyomi": ["およ.ぐ"],
+    "onyomi": ["エイ"],
+    "radicals_breakdown": "氵 (Air) + 永 (Abadi/Panjang)",
+    "unified_mnemonic": "Menggerakkan tubuh di dalam air (kiri) melintasi lintasan kolam yang panjang (kanan) adalah olahraga Berenang. Bayangkan kamu berhasil memecahkan rekor Berenang dan mendapatkan nilai EI (エイ / A) dari pelatih.",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_251",
+    "kanji": "服",
+    "meaning": ["Pakaian", "Baju", "Tunduk"],
+    "kunyomi": [],
+    "onyomi": ["フク"],
+    "radicals_breakdown": "月 (Bulan/Tubuh) + 卩 (Segel/Lutut) + 又 (Tangan)",
+    "unified_mnemonic": "Perhatikan bagian tubuh di sebelah kiri (月) dan tangan di kanan bawah (又) yang merapikan kain agar menempel pas di badan; itulah Pakaian. Bayangkan Pakaian baru yang kamu beli itu penuh dengan keberuntungan atau FUKU (フク).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_252",
+    "kanji": "洋",
+    "meaning": ["Barat", "Samudra", "Lautan luas"],
+    "kunyomi": [],
+    "onyomi": ["ヨウ"],
+    "radicals_breakdown": "氵 (Air) + 羊 (Domba)",
+    "unified_mnemonic": "Air (kiri) yang membentang sangat luas hingga ke negeri tempat orang beternak domba di benua Barat (kanan); ini melambangkan Samudra atau gaya Barat. Bayangkan kapal yang melintasi Samudra itu bergoyang naik turun seperti mainan YOU-yo (ヨウ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_253",
+    "kanji": "和",
+    "meaning": ["Harmoni", "Damai", "Jepang"],
+    "kunyomi": ["やわ.らぐ", "なご.む"],
+    "onyomi": ["ワ", "オ"],
+    "radicals_breakdown": "禾 (Padi) + 口 (Mulut)",
+    "unified_mnemonic": "Ketika hasil panen padi (kiri) cukup untuk mengisi setiap mulut penduduk (kanan), terciptalah suasana Damai dan Harmoni di negeri Jepang. Bayangkan suasana Harmoni itu membuat semua orang tersenyum dan menyapa lewat WA (ワ).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_254",
+    "kanji": "洗",
+    "meaning": ["Mencuci", "Membersihkan"],
+    "kunyomi": ["あら.う"],
+    "onyomi": ["セン"],
+    "radicals_breakdown": "氵 (Air) + 先 (Sebelumnya/Duluan)",
+    "unified_mnemonic": "Gunakan air bersih (kiri) untuk membilas kotoran terlebih dahulu (kanan) sebelum dipakai kembali; inilah aksi Mencuci. Bayangkan saat Mencuci baju, kamu menemukan uang koin SEN (セン) di dalam saku.",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_255",
+    "kanji": "浴",
+    "meaning": ["Mandi", "Menyiram diri"],
+    "kunyomi": ["あ.びる", "あ.びせる"],
+    "onyomi": ["ヨク"],
+    "radicals_breakdown": "氵 (Air) + 谷 (Lembah)",
+    "unified_mnemonic": "Air segar (kiri) yang mengalir deras di dalam lembah alami (kanan) menjadi tempat yang sangat menyegarkan untuk Mandi. Bayangkan setelah Mandi di air terjun lembah, tubuhmu terasa sangat nyaman dan YOKU-tta (ヨク / syukurlah).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_256",
+    "kanji": "頭",
+    "meaning": ["Kepala", "Otak", "Pemimpin"],
+    "kunyomi": ["あたま", "かしら"],
+    "onyomi": ["トウ", "ズ"],
+    "radicals_breakdown": "豆 (Kacang) + 頁 (Kepala/Halaman)",
+    "unified_mnemonic": "Di sebelah kanan ada radikal kepala, dan di sebelah kiri ada bentuk kacang (豆) yang melambangkan otak di dalamnya; ini adalah Kepala manusia. Bayangkan Kepala patung raksasa itu dipahat menyerupai menara TOU-kyou (トウ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_257",
+    "kanji": "顔",
+    "meaning": ["Wajah", "Muka", "Ekspresi"],
+    "kunyomi": ["かお"],
+    "onyomi": ["ガン"],
+    "radicals_breakdown": "彦 (Pemuda tampan) + 頁 (Kepala)",
+    "unified_mnemonic": "Gabungan antara sosok pemuda tampan di sebelah kiri dan bagian kepala di sebelah kanan menampilkan rupa atau Wajah seseorang. Bayangkan Wajah heroik itu milik tokoh anime terkenal bernama GAN-damu (ガン / Gundam).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_258",
+    "kanji": "声",
+    "meaning": ["Suara", "Vokal"],
+    "kunyomi": ["こえ", "こわ-"],
+    "onyomi": ["セイ", "ショウ"],
+    "radicals_breakdown": "士 (Samurai) + 尸 (Tubuh/Gema)",
+    "unified_mnemonic": "Seorang samurai di bagian atas (士) berteriak lantang sehingga getaran tubuhnya (bawah) menghasilkan Suara yang menggema. Bayangkan Suara lantang itu terdengar hingga ke pusat penelitian SEI-ns (セイ / sains).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_259",
+    "kanji": "首",
+    "meaning": ["Leher", "Kepala", "Awal"],
+    "kunyomi": ["くび"],
+    "onyomi": ["シュ"],
+    "radicals_breakdown": "丷 (Rambut) + 一 (Garis) + 自 (Hidung/Wajah)",
+    "unified_mnemonic": "Lihatlah helaian rambut di bagian paling atas dan wajah di bagian bawah; bagian tubuh yang menopang kepala tepat di bawahnya adalah Leher. Bayangkan di sekitar Leher itu melilit syal tebal berbulu SHU-ba (シュ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_260",
+    "kanji": "髪",
+    "meaning": ["Rambut"],
+    "kunyomi": ["かみ"],
+    "onyomi": ["ハツ"],
+    "radicals_breakdown": "長 (Panjang) + 彡 (Helaian) + 友 (Teman)",
+    "unified_mnemonic": "Di bagian atas ada tanda panjang dan tiga garis helaian halus yang tumbuh di kepala temanmu (bawah); itulah Rambut. Bayangkan Rambut panjang itu tertiup angin hingga menerbangkan topi HATSU (ハツ / hats).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_261",
+    "kanji": "色",
+    "meaning": ["Warna", "Corak"],
+    "kunyomi": ["いろ"],
+    "onyomi": ["ショク", "シキ"],
+    "radicals_breakdown": "⺈ (Orang di atas) + 巴 (Tubuh melengkung)",
+    "unified_mnemonic": "Bentuknya melukiskan dua sosok yang saling berdekatan dengan ekspresi wajah yang merona cerah, menampilkan beragam Warna. Bayangkan palet Warna cat air itu ditata rapi di atas meja SHIKI-shi (シキ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_262",
+    "kanji": "黄",
+    "meaning": ["Kuning"],
+    "kunyomi": ["き", "こ-"],
+    "onyomi": ["コウ", "オウ"],
+    "radicals_breakdown": "廿 (Dua puluh/Rumput) + 由 (Sawah/Asal) + 八 (Kaki)",
+    "unified_mnemonic": "Perhatikan hamparan tanaman di atas ladang luas yang mulai menguning cerah saat musim panen tiba; itulah warna Kuning keemasan. Bayangkan ladang Kuning itu dijaga oleh seorang kaisar bernama KOU-tei (コウ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_263",
+    "kanji": "緑",
+    "meaning": ["Hijau", "Kehijauan"],
+    "kunyomi": ["みどり"],
+    "onyomi": ["リョク", "ロク"],
+    "radicals_breakdown": "糸 (Benang) + 彑 (Bentuk ukiran) + 氺 (Air)",
+    "unified_mnemonic": "Benang sutra halus (kiri) yang dicelupkan ke dalam pewarna alami dari air tanaman (kanan) menghasilkan kain berwarna Hijau segar. Bayangkan dedaunan Hijau itu memancarkan energi kekuatan RYOKU (リョク).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_264",
+    "kanji": "光",
+    "meaning": ["Cahaya", "Sinar", "Bersinar"],
+    "kunyomi": ["ひかり", "ひか.る"],
+    "onyomi": ["コウ"],
+    "radicals_breakdown": "小 (Kecil/Percikan) + 一 (Garis) + 儿 (Kaki)",
+    "unified_mnemonic": "Lihatlah percikan api terang di bagian atas yang memancar ke segala arah di atas kaki penopangnya (bawah); itulah Cahaya yang menyilaukan. Bayangkan Cahaya terang itu berasal dari lampu sorot KOU-jou (コウ / pabrik).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_265",
+    "kanji": "星",
+    "meaning": ["Bintang"],
+    "kunyomi": ["ほし"],
+    "onyomi": ["セイ", "ショウ"],
+    "radicals_breakdown": "日 (Matahari/Benda langit) + 生 (Lahir/Tumbuh)",
+    "unified_mnemonic": "Benda langit bercahaya (atas) yang seolah lahir bermunculan satu per satu saat langit mulai gelap (bawah) adalah Bintang. Bayangkan Bintang jatuh itu melesat cepat menembus atmosfer dan dikagumi ahli SEI-ns (セイ / sains).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_266",
+    "kanji": "雪",
+    "meaning": ["Salju"],
+    "kunyomi": ["ゆき"],
+    "onyomi": ["セツ"],
+    "radicals_breakdown": "雨 (Hujan/Cuaca) + 彐 (Tangan menyapu)",
+    "unified_mnemonic": "Titik-titik air dari awan hujan (atas) yang membeku menjadi butiran putih lembut sehingga bisa disapu dengan tangan (bawah) adalah Salju. Bayangkan butiran Salju itu menyelimuti seluruh desa dalam satu SETSU-na (セツ / sekejap).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_267",
+    "kanji": "雲",
+    "meaning": ["Awan"],
+    "kunyomi": ["くも"],
+    "onyomi": ["ウン"],
+    "radicals_breakdown": "雨 (Hujan/Cuaca) + 云 (Berputar/Uap)",
+    "unified_mnemonic": "Uap air yang menggumpal dan berputar melayang di angkasa (bawah) tepat di bawah langit pembawa hujan (atas) adalah Awan. Bayangkan Awan putih empuk itu berbunyi 'UN-g!' (ウン) saat dinaiki oleh dewa.",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_268",
+    "kanji": "晴",
+    "meaning": ["Cerah", "Terang"],
+    "kunyomi": ["は.れる", "は.らす"],
+    "onyomi": ["セイ"],
+    "radicals_breakdown": "日 (Matahari) + 青 (Biru)",
+    "unified_mnemonic": "Ketika matahari (kiri) bersinar terang tanpa halangan di tengah langit yang berwarna biru bersih (kanan), cuaca hari itu sangat Cerah. Bayangkan langit Cerah biru itu membuat suasana hati menjadi sangat SEI-hat (セイ).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_269",
+    "kanji": "曇",
+    "meaning": ["Mendung", "Berawan"],
+    "kunyomi": ["くも.る"],
+    "onyomi": ["ドン"],
+    "radicals_breakdown": "日 (Matahari) + 雲 (Awan)",
+    "unified_mnemonic": "Coba lihat matahari di bagian atas yang tertutup rapat oleh gumpalan awan tebal di bagian bawah; langit pun menjadi gelap dan Mendung. Bayangkan langit Mendung itu membuat suasana terasa berat seperti suara gong 'DON!' (ドン).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_270",
+    "kanji": "石",
+    "meaning": ["Batu"],
+    "kunyomi": ["いし"],
+    "onyomi": ["セキ", "シャク"],
+    "radicals_breakdown": "厂 (Tebing) + 口 (Kotak/Bongkahan)",
+    "unified_mnemonic": "Sebuah bongkahan keras berbentuk kotak (bawah) yang jatuh menggelinding dari bawah tebing curam (atas) adalah Batu. Bayangkan Batu kristal berharga itu dijaga ketat oleh petugas SEKI-uriti (セキ / sekuriti).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_271",
+    "kanji": "岩",
+    "meaning": ["Batu karang", "Tebing batu"],
+    "kunyomi": ["いわ"],
+    "onyomi": ["ガン"],
+    "radicals_breakdown": "山 (Gunung) + 石 (Batu)",
+    "unified_mnemonic": "Tumpukan batu besar (bawah) yang menyatu membentuk struktur kokoh di lereng gunung (atas) adalah Batu karang atau Tebing batu. Bayangkan Batu karang raksasa itu sangat keras hingga peluru GAN (ガン / gun) pun memantul.",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_272",
+    "kanji": "島",
+    "meaning": ["Pulau"],
+    "kunyomi": ["しま"],
+    "onyomi": ["トウ"],
+    "radicals_breakdown": "鳥 (Burung tanpa kaki) + 山 (Gunung)",
+    "unified_mnemonic": "Lihatlah puncak gunung (bawah) yang muncul di tengah lautan luas sebagai tempat singgah burung-burung laut (atas); daratan di tengah laut ini adalah Pulau. Bayangkan di Pulau tropis itu tumbuh pohon kelapa yang tinggi menjulang seperti menara TOU (トウ).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_273",
+    "kanji": "岸",
+    "meaning": ["Pantai", "Tepi sungai", "Pesisir"],
+    "kunyomi": ["きし"],
+    "onyomi": ["ガン"],
+    "radicals_breakdown": "山 (Gunung) + 厂 (Tebing) + 干 (Kering/Perisai)",
+    "unified_mnemonic": "Tebing berbatu di kaki gunung (atas) yang menahan ombak air sehingga daratannya tetap kering (bawah) adalah garis Pantai atau Pesisir. Bayangkan di tepi Pantai itu terdampar robot raksasa GAN-damu (ガン).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_274",
+    "kanji": "港",
+    "meaning": ["Pelabuhan"],
+    "kunyomi": ["みなと"],
+    "onyomi": ["コウ"],
+    "radicals_breakdown": "氵 (Air) + 共 (Bersama) + 己 (Diri/Kelok)",
+    "unified_mnemonic": "Perairan tenang (kiri) tempat berbagai kapal berkumpul bersama-sama (kanan) untuk bersandar dan membongkar muatan adalah Pelabuhan. Bayangkan di Pelabuhan besar itu berdiri mercusuar yang bersinar KOU-ning (コウ / kuning).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_275",
+    "kanji": "船",
+    "meaning": ["Kapal", "Perahu"],
+    "kunyomi": ["ふね", "ふな-"],
+    "onyomi": ["セン"],
+    "radicals_breakdown": "舟 (Perahu) + 几 (Layar/Meja) + 口 (Kabin)",
+    "unified_mnemonic": "Di sebelah kiri ada gambar lambung perahu kayu, dan di sebelah kanan ada layar beserta kabin penumpang; kendaraan air ini adalah Kapal. Bayangkan harga tiket naik Kapal pesiar itu hanya seribu SEN (セン).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_276",
+    "kanji": "橋",
+    "meaning": ["Jembatan"],
+    "kunyomi": ["はし"],
+    "onyomi": ["キョウ"],
+    "radicals_breakdown": "木 (Kayu) + 喬 (Tinggi/Melengkung)",
+    "unified_mnemonic": "Konstruksi kayu (kiri) yang dibangun melengkung tinggi di atas aliran sungai (kanan) agar orang bisa menyeberang adalah Jembatan. Bayangkan Jembatan merah yang ikonik itu berada di kota KYOU-to (キョウ / Kyoto).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_277",
+    "kanji": "坂",
+    "meaning": ["Tanjakan", "Lereng"],
+    "kunyomi": ["さか"],
+    "onyomi": ["ハン"],
+    "radicals_breakdown": "土 (Tanah) + 反 (Berbalik/Miring)",
+    "unified_mnemonic": "Permukaan tanah (kiri) yang naik miring menentang arah datar (kanan) membentuk jalanan Tanjakan atau Lereng bukit. Bayangkan mendaki Tanjakan curam itu sangat melelahkan sampai kamu makan dua potong HAN-baga (ハン / hamburger).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_278",
+    "kanji": "角",
+    "meaning": ["Sudut", "Pojok", "Tanduk"],
+    "kunyomi": ["かど", "つの"],
+    "onyomi": ["カク"],
+    "radicals_breakdown": "⺈ (Ujung runcing) + 用 (Guna/Kotak)",
+    "unified_mnemonic": "Bentuknya menyerupai ujung runcing di bagian atas yang menempel pada pangkal kotak di bawah; ini melambangkan Tanduk hewan sekaligus Sudut ruangan. Bayangkan di Sudut ruangan itu tersimpan kotak KAKU-s (カク / kaktus).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_279",
+    "kanji": "曲",
+    "meaning": ["Belok", "Melengkung", "Lagu"],
+    "kunyomi": ["ま.がる", "ま.げる"],
+    "onyomi": ["キョク"],
+    "radicals_breakdown": "曲 (Kotak dengan garis berliku)",
+    "unified_mnemonic": "Perhatikan garis-garis di dalam kotak yang tampak berliku dan tidak lurus; ini melambangkan jalan yang Belok atau alunan nada Lagu yang naik turun. Bayangkan kamu memutar Lagu favoritmu di setiap tikungan Belok jalanan KYOKU-to (キョク).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_280",
+    "kanji": "直",
+    "meaning": ["Lurus", "Memperbaiki", "Langsung"],
+    "kunyomi": ["なお.す", "なお.る", "ただ.ちに"],
+    "onyomi": ["チョク", "ジキ"],
+    "radicals_breakdown": "十 (Sepuluh) + 目 (Mata) + 𠃊 (Garis siku)",
+    "unified_mnemonic": "Sepuluh mata (atas) mengawasi garis siku pengukur (bawah) untuk memastikan semuanya sejajar Lurus dan memperbaiki bagian yang bengkok. Bayangkan penggaris Lurus itu terbuat dari batang coklat CHOKU-reto (チョク).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_281",
+    "kanji": "渡",
+    "meaning": ["Menyeberang", "Menyerahkan"],
+    "kunyomi": ["わた.る", "わた.す"],
+    "onyomi": ["ト"],
+    "radicals_breakdown": "氵 (Air) + 度 (Derajat/Kali)",
+    "unified_mnemonic": "Kamu melintasi aliran air sungai (kiri) untuk berpindah ke sisi seberang (kanan); inilah tindakan Menyeberang atau Menyerahkan barang ke pihak lain. Bayangkan saat Menyeberang jembatan, kamu menenteng tas TO-te (ト / tote bag).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_282",
+    "kanji": "届",
+    "meaning": ["Sampai", "Terkirim", "Melaporkan"],
+    "kunyomi": ["とど.く", "とど.ける"],
+    "onyomi": ["トドケ"],
+    "radicals_breakdown": "尸 (Atap/Rumah) + 由 (Alasan/Kotak paket)",
+    "unified_mnemonic": "Sebuah kotak paket (di dalam) akhirnya tiba dengan selamat di bawah atap pintu rumah penerima (garis luar); artinya paket telah Terkirim dan Sampai. Bayangkan paket yang Sampai itu berisi boneka karakter TODO-roki (トド).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_283",
+    "kanji": "返",
+    "meaning": ["Mengembalikan", "Membalas"],
+    "kunyomi": ["かえ.す", "かえ.る"],
+    "onyomi": ["ヘン"],
+    "radicals_breakdown": "⻌ (Jalan) + 反 (Berbalik/Melawan)",
+    "unified_mnemonic": "Kamu berbalik arah (kanan) dan menyusuri jalan pulang (kiri) untuk Mengembalikan barang yang sempat terbawa. Bayangkan saat Mengembalikan buku itu, kamu dikejar oleh seekor ayam betina HEN (ヘン).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_284",
+    "kanji": "変",
+    "meaning": ["Berubah", "Aneh", "Mengubah"],
+    "kunyomi": ["か.わる", "か.える"],
+    "onyomi": ["ヘン"],
+    "radicals_breakdown": "亦 (Juga/Tampilan) + 夂 (Kaki bergerak)",
+    "unified_mnemonic": "Ketika tampilan seseorang di bagian atas terus berganti seiring langkahnya (bawah), wujudnya pun Berubah menjadi sesuatu yang terlihat Aneh. Bayangkan makhluk yang Berubah Aneh itu memakai kostum HEN-shin (ヘン / pahlawan bertopeng).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_285",
+    "kanji": "化",
+    "meaning": ["Berubah", "Transformasi", "Membudaya"],
+    "kunyomi": ["ば.ける", "ば.かす"],
+    "onyomi": ["カ", "ケ"],
+    "radicals_breakdown": "亻 (Orang) + 匕 (Sendok/Orang duduk)",
+    "unified_mnemonic": "Di sebelah kiri ada orang yang berdiri tegak, dan di sebelah kanan sosok itu telah duduk Berubah posisi; ini melambangkan proses Transformasi atau Perubahan wujud. Bayangkan kekuatan Transformasi itu dimiliki oleh penyihir KA-mi (カ).",
+    "jlpt_tag": "N3"
+  },
+  {
+    "id": "k_286",
+    "kanji": "研",
+    "meaning": ["Mengasah", "Meneliti"],
+    "kunyomi": ["と.ぐ"],
+    "onyomi": ["ケン"],
+    "radicals_breakdown": "石 (Batu) + 开 (Dua tangan/Pintu terbuka)",
+    "unified_mnemonic": "Menggosokkan bilah logam pada batu asah (kiri) dengan kedua tangan (kanan) untuk Mengasah ketajamannya, sama seperti mengasah pikiran saat Meneliti. Bayangkan ilmuwan yang sedang Meneliti itu bernama KEN-ji (ケン).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_287",
+    "kanji": "究",
+    "meaning": ["Menyelidiki", "Mendalami"],
+    "kunyomi": ["きわ.める"],
+    "onyomi": ["キュウ"],
+    "radicals_breakdown": "穴 (Lubang/Gua) + 九 (Sembilan)",
+    "unified_mnemonic": "Kamu masuk menelusuri lubang gua (atas) hingga ke sudut kesembilan yang paling dalam (bawah) untuk Menyelidiki misteri di dalamnya. Bayangkan saat Menyelidiki gua gelap itu, kamu membawa tongkat lampu KYUU (キュウ / cue).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_288",
+    "kanji": "質",
+    "meaning": ["Kualitas", "Pertanyaan", "Isi"],
+    "kunyomi": ["たち", "ただ.す"],
+    "onyomi": ["シツ", "シチ"],
+    "radicals_breakdown": "斤 (Kapak) + 斤 (Kapak) + 貝 (Kerang/Uang)",
+    "unified_mnemonic": "Dua kapak penguji di bagian atas memeriksa keaslian dan nilai uang kerang di bagian bawah untuk memastikan Kualitas serta mengajukan Pertanyaan. Bayangkan barang dengan Kualitas terbaik itu disimpan di dalam ruangan SHITSU (シツ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_289",
+    "kanji": "問",
+    "meaning": ["Pertanyaan", "Masalah", "Bertanya"],
+    "kunyomi": ["と.う", "と.い"],
+    "onyomi": ["モン"],
+    "radicals_breakdown": "門 (Gerbang) + 口 (Mulut)",
+    "unified_mnemonic": "Seseorang berdiri di depan gerbang besar (luar) sambil membuka mulutnya (dalam) untuk mengajukan Pertanyaan kepada penjaga. Bayangkan Pertanyaan sulit itu diberikan oleh penjaga gerbang bernama MON-ta (モン).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_290",
+    "kanji": "題",
+    "meaning": ["Topik", "Judul", "Soal"],
+    "kunyomi": [],
+    "onyomi": ["ダイ"],
+    "radicals_breakdown": "是 (Benar/Ini) + 頁 (Kepala/Halaman)",
+    "unified_mnemonic": "Di bagian atas halaman buku (kanan) tertulis pokok bahasan utama yang menjadi dasar kebenaran cerita (kiri); itulah Judul atau Topik Soal. Bayangkan Topik utama di buku itu membahas tentang lobak raksasa DAI-kon (ダイ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_291",
+    "kanji": "答",
+    "meaning": ["Jawaban", "Menjawab"],
+    "kunyomi": ["こた.える", "こた.え"],
+    "onyomi": ["トウ"],
+    "radicals_breakdown": "⺍ (Bambu) + 合 (Cocok/Sesuai)",
+    "unified_mnemonic": "Di atas gulungan kertas bambu (atas), tertulis solusi yang sangat cocok dan sesuai dengan pertanyaannya (bawah); itulah Jawaban yang tepat. Bayangkan semua Jawaban ujianmu sudah kamu tulis dengan pulpen TOU-mei (トウ / transparan).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_292",
+    "kanji": "試",
+    "meaning": ["Mencoba", "Menguji"],
+    "kunyomi": ["こころ.みる", "ため.す"],
+    "onyomi": ["シ"],
+    "radicals_breakdown": "言 (Kata-kata) + 式 (Upacara/Gaya)",
+    "unified_mnemonic": "Kamu mengucapkan kata-kata (kiri) sesuai dengan tata cara upacara formal (kanan) untuk Mencoba kemampuan bicaramu di depan penguji. Bayangkan saat Mencoba ujian lisan itu, kamu didampingi oleh guru SHI-nobi (シ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_293",
+    "kanji": "験",
+    "meaning": ["Ujian", "Pengalaman", "Efek"],
+    "kunyomi": ["あかし", "ため.す"],
+    "onyomi": ["ケン", "ゲン"],
+    "radicals_breakdown": "馬 (Kuda) + 僉 (Semua/Berkumpul)",
+    "unified_mnemonic": "Semua kuda pacuan (kiri) dikumpulkan bersama di lintasan (kanan) untuk menjalani Ujian kecepatan dan membuktikan Pengalaman mereka. Bayangkan kuda juara Ujian itu ditunggangi oleh joki KEN (ケン).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_294",
+    "kanji": "漢",
+    "meaning": ["Tiongkok", "Pria gagah"],
+    "kunyomi": [],
+    "onyomi": ["カン"],
+    "radicals_breakdown": "氵 (Air) + 艹 (Rumput) + 口 (Kotak) + 夫 (Suami/Pria)",
+    "unified_mnemonic": "Perhatikan radikal air di kiri dan sosok pria gagah di bawah rerumputan di kanan; ini melambangkan peradaban besar di sekitar sungai Han di negeri Tiongkok. Bayangkan sejarah Tiongkok kuno itu ditulis di atas kaleng KAN (カン).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_295",
+    "kanji": "字",
+    "meaning": ["Huruf", "Karakter", "Tulisan"],
+    "kunyomi": ["あざ"],
+    "onyomi": ["ジ"],
+    "radicals_breakdown": "宀 (Atap) + 子 (Anak)",
+    "unified_mnemonic": "Seorang anak (bawah) duduk belajar di bawah atap rumah (atas) untuk berlatih menulis setiap Huruf dan Karakter dengan rapi. Bayangkan Huruf indah yang ditulis anak itu dipuji oleh kakek JI-isan (ジ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_296",
+    "kanji": "文",
+    "meaning": ["Kalimat", "Sastra", "Tulisan"],
+    "kunyomi": ["ふみ"],
+    "onyomi": ["ブン", "モン"],
+    "radicals_breakdown": "亠 (Topi) + 乂 (Garis menyilang)",
+    "unified_mnemonic": "Garis-garis yang saling menyilang indah membentuk pola ukiran artistik; pola terstruktur ini melambangkan Kalimat dan karya Sastra. Bayangkan buku Sastra tebal itu dibaca sambil makan roti manis BUN (ブン / bun).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_297",
+    "kanji": "英",
+    "meaning": ["Inggris", "Pahlawan", "Cemerlang"],
+    "kunyomi": ["はなぶさ"],
+    "onyomi": ["エイ"],
+    "radicals_breakdown": "艹 (Rumput/Bunga) + 央 (Tengah)",
+    "unified_mnemonic": "Bunga paling indah (atas) yang mekar tepat di bagian tengah taman (bawah) melambangkan sosok Pahlawan cemerlang dan juga dipakai untuk menyebut negeri Inggris. Bayangkan pahlawan dari Inggris itu selalu mendapat nilai EI (エイ / A).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_298",
+    "kanji": "紙",
+    "meaning": ["Kertas"],
+    "kunyomi": ["かみ"],
+    "onyomi": ["シ"],
+    "radicals_breakdown": "糸 (Benang/Serat) + 氏 (Klan/Nama)",
+    "unified_mnemonic": "Serat tumbuhan halus seperti benang (kiri) yang diolah menjadi lembaran tipis untuk menuliskan nama keluarga (kanan) adalah Kertas. Bayangkan lembaran Kertas putih itu dilipat menjadi origami berbentuk SHI-nga (シ / singa).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_299",
+    "kanji": "絵",
+    "meaning": ["Lukisan", "Gambar"],
+    "kunyomi": [],
+    "onyomi": ["カイ", "エ"],
+    "radicals_breakdown": "糸 (Benang) + 会 (Bertemu/Berkumpul)",
+    "unified_mnemonic": "Beragam warna benang (kiri) yang dipadukan berkumpul bersama di atas kanvas (kanan) menciptakan sebuah Lukisan atau Gambar yang indah. Bayangkan Lukisan karya seniman itu dipamerkan dalam acara pertemuan KAI-gi (カイ).",
+    "jlpt_tag": "N4"
+  },
+  {
+    "id": "k_300",
+    "kanji": "説",
+    "meaning": ["Menjelaskan", "Teori", "Pendapat"],
+    "kunyomi": ["と.く"],
+    "onyomi": ["セツ", "ゼイ"],
+    "radicals_breakdown": "言 (Kata-kata) + 兌 (Menukar/Menyenangkan)",
+    "unified_mnemonic": "Menggunakan kata-kata yang jelas (kiri) agar pendengar mengerti dan merasa senang dengan penjelasanmu (kanan) adalah tindakan Menjelaskan suatu Teori. Bayangkan dosen itu Menjelaskan teori rumit hanya dalam satu SETSU-kan (セツ / detik).",
+    "jlpt_tag": "N4"
   }
 ]
