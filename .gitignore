@@ -37,7 +37,7 @@ ui-debug.log*
 
 # AI Studio Internal Workspace Metadata (hidden from GitHub, kept locally)
 .aistudio/
-aistudio/
+public/assets/aistudio/
 
 # Logs & Temporary Files
 *.log
