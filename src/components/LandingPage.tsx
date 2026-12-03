@@ -301,11 +301,11 @@ export default function LandingPage({ user, authReady }: LandingPageProps) {
           {/* Ringkasan Kuantitatif Sistem */}
           <div className="mt-12 grid grid-cols-2 lg:grid-cols-4 border border-white/10 rounded-2xl bg-[#111624] divide-y lg:divide-y-0 lg:divide-x divide-white/10">
             <div className="p-5 sm:p-6">
-              <p className="text-2xl sm:text-3xl font-bold text-white font-mono tabular-nums">100+</p>
+              <p className="text-2xl sm:text-3xl font-bold text-white font-mono tabular-nums">300+</p>
               <p className="text-[14px] text-[#94A3B8] mt-1 leading-snug">Kanji terkurasi bertahap</p>
             </div>
             <div className="p-5 sm:p-6">
-              <p className="text-2xl sm:text-3xl font-bold text-white font-mono tabular-nums">60+</p>
+              <p className="text-2xl sm:text-3xl font-bold text-white font-mono tabular-nums">180+</p>
               <p className="text-[14px] text-[#94A3B8] mt-1 leading-snug">Kosakata &amp; kalimat konteks</p>
             </div>
             <div className="p-5 sm:p-6">
